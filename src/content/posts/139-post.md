@@ -149,4 +149,4 @@ thumbnail: "/images/139/img.jpg"
 
 <figcaption></figcaption>
 </figure></p>
-</hr></div>
+</div>

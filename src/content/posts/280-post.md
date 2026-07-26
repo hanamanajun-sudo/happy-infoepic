@@ -92,22 +92,22 @@ thumbnail: "/images/280/img.gif"
 <p>이때 개인전에서 쇼트 15위 프리 14위 최종 15위를 했고 이는 한국 남자</p>
 <p>싱글 동계올림픽 최고 성적이에요.</p>
 
-<h1>남자 싱글 우승 차준환 프리 연기</h1>
+<h2>남자 싱글 우승 차준환 프리 연기</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/PtnihmI3jvY" width="860"></iframe>
 <figcaption></figcaption>
 </figure>
-<h1>차준환, 역대 최고 무대 영어해설 (더 파이어 위딘) [ISU/4대륙피겨선수권/JunhwanCha]</h1>
+<h2>차준환, 역대 최고 무대 영어해설 (더 파이어 위딘) [ISU/4대륙피겨선수권/JunhwanCha]</h2>
 
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/CA1eUZATGm4" width="860"></iframe>
 <figcaption></figcaption>
 </figure>
-<h1>2017.02.09 3 Rising Stars' Documentary in Winter Sports - Jun Hwan CHA cut (차준환 다큐멘터리)</h1>
+<h2>2017.02.09 3 Rising Stars' Documentary in Winter Sports - Jun Hwan CHA cut (차준환 다큐멘터리)</h2>
 
 
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/Kumn1pApxLU" width="860"></iframe>
 <figcaption></figcaption>
 </figure>
-<h1>(역시는 역시) 피겨 왕자 차준환(Cha Jun Hwan)， 80cm 림보 성공↗ 요즘애들 22회</h1>
+<h2>(역시는 역시) 피겨 왕자 차준환(Cha Jun Hwan)， 80cm 림보 성공↗ 요즘애들 22회</h2>
 
 
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/d_NNyhuvUf0" width="860"></iframe>

@@ -49,13 +49,6 @@ thumbnail: "/images/80/이미지_28.png"
 <p style="font-size: 1.12em;"><br/><br/><span style="background-color: #f6e199;"><b>홍철책빵 위치:  </b></span></p>
 <p>서울시 용산구 후암동 123-11 </p>
 <p>(<b>한강대로 102길 57)</b></p>
-
-
-
-<p>지도는 제공되지 않습니다.</p>
-
-
-
 <h3><b><span style="background-color: #f6e199;">홍철 빵집 가격 대  </span></b></h3>
 <p>통에 들어있는 사브레 쿠키는 만원 </p>
 <p>빵은 6천원에서 4천원 사이 쯤</p>
@@ -272,4 +265,4 @@ thumbnail: "/images/80/이미지_28.png"
 </figure></p>
 <p>자기애는 노홍철 님이 세계 순위권 아닐까요? ㅋㅋ</p>
 
-</hr></div>
+</div>

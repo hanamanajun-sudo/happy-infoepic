@@ -229,9 +229,4 @@ thumbnail: "/images/212/videoplayback_mp4_20200309_130653_837.jpg"
 
 <p>참조 기사 아래 링크</p>
 <p><a href="https://entertain.v.daum.net/v/20200309110508011" rel="noopener" target="_blank">https://entertain.v.daum.net/v/20200309110508011</a></p>
-
-
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-</hr></div>
+</div>

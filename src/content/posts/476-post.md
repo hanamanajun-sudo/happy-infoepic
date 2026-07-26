@@ -50,5 +50,6 @@ thumbnail: "/images/476/breakingBad-se000.jpg"
 
 <p><a href="https://happy.infoepic.com/entry/%EB%B8%8C%EB%9E%98%EC%9D%B4%ED%82%B9%EB%B0%B0%EB%93%9C-%EB%B2%A0%EB%8D%94%EC%BD%9C%EC%82%AC%EC%9A%B8-%EC%98%A4%EC%9E%90%ED%81%AC-%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94-%EC%82%AC%EB%9E%8C%EC%97%90%EA%B2%8C-%EB%93%9C%EB%9D%BC%EB%A7%88-%EC%B6%94%EC%B2%9C" style="background-color: #e6f5ff; color: #0070d1; text-align: start;">2024.05.09 - [문화&amp;연예 트렌트/영화&amp;드라마&amp;TV] - 브래이킹배드, 베더콜사울, 오자크 좋아하는 사람에게 드라마 추천</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/%EB%B8%8C%EB%9E%98%EC%9D%B4%ED%82%B9%EB%B0%B0%EB%93%9C-%EB%B2%A0%EB%8D%94%EC%BD%9C%EC%82%AC%EC%9A%B8-%EC%98%A4%EC%9E%90%ED%81%AC-%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94-%EC%82%AC%EB%9E%8C%EC%97%90%EA%B2%8C-%EB%93%9C%EB%9D%BC%EB%A7%88-%EC%B6%94%EC%B2%9C" rel="noopener" target="_blank">브래이킹배드, 베더콜사울, 오자크 좋아하는 사람에게 드라마 추천</a></p>
+<p>빈스 길리건은 브레이킹 배드와 베터 콜 사울 두 작품 모두 극찬을 받은 만큼, 완전히 다른 장르인 SF물에서 어떤 연출력을 보여줄지 기대가 큰데요. 레아 시혼과의 재회라는 점도 팬들에게는 반가운 소식이에요. 정식 공개까지는 시간이 걸리겠지만, 소식이 들어오는 대로 계속 업데이트하겠습니다.</p>
 
-</hr></div>
+</div>

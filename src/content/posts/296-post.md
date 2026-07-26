@@ -191,4 +191,4 @@ thumbnail: "/images/296/95766950_2988711557857483_9036289772611436544_o.png"
 <p><a href="https://happy.infoepic.com/entry/등교-선택권-내용은주의사항가정-학습도-출석-인정" rel="noopener" target="_blank">'등교 선택권' 내용은?/주의사항(가정 학습도 출석 인정)</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/등교-선택권-내용은주의사항가정-학습도-출석-인정" rel="noopener" target="_blank">'등교 선택권' 내용은?/주의사항(가정 학습도 출석 인정)</a></p>
 
-</hr></div>
+</div>

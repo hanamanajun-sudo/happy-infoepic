@@ -102,4 +102,8 @@ thumbnail: "/images/1/img.jpg"
 <p style="font-size: 1.25em;">산도가 높아 다른 베리 제품 보다 활용도가 높지 못한 부분이 있지만 </p>
 <p style="font-size: 1.25em;">원액을 활용한 조미료나 식초, 와인 등 그 활용이 넓어지고 있는 추세이다. </p>
 <p style="font-size: 1.25em;"> </p>
+<h2><span style="background-color: #99cefa;"><b>오미자 고르는 법과 보관법</b></span></h2>
+<p style="font-size: 1.25em;">좋은 오미자는 알이 굵고 색이 선명한 붉은빛을 띠며, 껍질에 주름이 적고 만졌을 때 탄력이 있는 것이 상품이다.</p>
+<p style="font-size: 1.25em;">건오미자는 밀폐 용기에 담아 서늘하고 그늘진 곳에 보관하면 오래 두고 먹을 수 있고, 오미자청은 냉장 보관하면 더 오래 신선하게 즐길 수 있다.</p>
+<p style="font-size: 1.25em;">차로 우려낼 때는 하루 정도 찬물에 담가 두면 색과 맛이 은은하게 우러나오니, 뜨거운 물보다는 찬물 우림을 추천한다.</p>
 </div>

@@ -157,4 +157,4 @@ thumbnail: "/images/394/img.jpg"
 <figcaption></figcaption>
 </figure>
 
-</hr></div>
+</div>

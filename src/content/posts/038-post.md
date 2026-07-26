@@ -72,7 +72,7 @@ thumbnail: "/images/38/img.png"
 </figure></p>
 <p>아래는 </p>
 <p><b>인터넷에 퍼져있는 여러 사람들의 솔직한 맛 평가:</b></p>
-<h1>후기/맛 평가 모음: </h1>
+<h2>후기/맛 평가 모음: </h2>
 <table border="1" style="border-collapse: collapse; width: 100%;" width="604">
 <tbody>
 <tr>
@@ -96,6 +96,7 @@ thumbnail: "/images/38/img.png"
 <blockquote>
 <p><b>시즌 메뉴는 기대감을 발을 동동 거리고 <br/>먹은 사람들은 달아서 발을 동동 거리고<br/><br/></b></p>
 </blockquote>
+<p>단 것을 좋아하는 분들에게는 확실한 만족감을 줄 수 있는 메뉴지만, 평소 단맛에 예민한 편이라면 시럽이나 휘핑을 조절해서 주문하는 걸 추천해요.</p>
 <p><span style="background-color: #f6e199;">[함께 보면 좋은 관련 글]</span></p>
 <p style="text-align: left;"><span style="background-color: #f6e199;"><a href="https://happy.infoepic.com/entry/외국인에게-알려주는-짜장면-1편1" style="background-color: #f6e199;">홀리데이 화이트 뱅쇼/ 후기 모음 (스벅 크리스마스)</a></span></p>
 <p style="text-align: left;"><span style="background-color: #f6e199;"><a href="https://happy.infoepic.com/entry/외국인에게-알려주는-짜장면-1편2" style="background-color: #f6e199;">홀리데이 민트 초콜릿/ 후기 모음 </a><a href="https://happy.infoepic.com/entry/외국인에게-알려주는-짜장면-1편1" style="background-color: #f6e199;">(스벅 크리스마스)</a></span></p>

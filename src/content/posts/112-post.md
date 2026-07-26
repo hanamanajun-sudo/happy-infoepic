@@ -92,7 +92,7 @@ thumbnail: "/images/112/thumbnail.jpg"
 
 <hr contenteditable="false"/>
 <p><br/><br/></p>
-<h1 class="tt-youtube-plugin" style="box-sizing: border-box; font-family: Arial, 돋움, Dotum, AppleGothic, sans-serif; border-width: 0px 0px 2px 10px; word-spacing: 3px; border-bottom-style: solid; border-bottom-color: #707070; text-align: left; border-left-style: solid; border-left-color: #333333; margin: 5px 0px; letter-spacing: 1px; line-height: 1.5; border-image: initial; padding: 3px 5px;"><span style="font-size: 14pt; font-family: 맑은 고딕,sans-serif; color: #000000;"><b>리미트리스</b></span></h1>
+<h2 class="tt-youtube-plugin" style="box-sizing: border-box; font-family: Arial, 돋움, Dotum, AppleGothic, sans-serif; border-width: 0px 0px 2px 10px; word-spacing: 3px; border-bottom-style: solid; border-bottom-color: #707070; text-align: left; border-left-style: solid; border-left-color: #333333; margin: 5px 0px; letter-spacing: 1px; line-height: 1.5; border-image: initial; padding: 3px 5px;"><span style="font-size: 14pt; font-family: 맑은 고딕,sans-serif; color: #000000;"><b>리미트리스</b></span></h2>
 <h3><b><span style="color: #ef5369;"><b><span style="color: #ef5369;">▶</span></b><span style="color: #333333;">리미트리스 한줄 줄거리</span></span></b></h3>
 <blockquote><b><span style="color: #333333;">육</span></b></blockquote>
 
@@ -181,4 +181,4 @@ thumbnail: "/images/112/thumbnail.jpg"
 
 
 
-</hr></div>
+</div>

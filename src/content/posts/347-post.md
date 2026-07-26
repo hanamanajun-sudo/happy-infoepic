@@ -144,4 +144,4 @@ thumbnail: "/images/347/img.png"
 <h3> </h3>
 
 
-</hr></div>
+</div>

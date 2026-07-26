@@ -44,7 +44,7 @@ thumbnail: "/images/285/img.jpg"
 <p><b><b><b>로튼 토마토: 92%</b></b></b></p>
 
 <p><span style="background-color: #f6e199;"><u><b><b><b>이건 필수로 보세요. 강추하는 작품 이에요. 두번 보세요. 다시 보세요.</b></b></b></u></span></p>
-<h1>우리의 지구 | 공식 예고편 [HD] | Netflix</h1>
+<h2>우리의 지구 | 공식 예고편 [HD] | Netflix</h2>
 <p><b><b><b><a href="https://youtu.be/OksOeb0QQlk" rel="noopener" target="_blank">https://youtu.be/OksOeb0QQlk</a></b></b></b></p>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/OksOeb0QQlk" width="860"></iframe>
 <figcaption style="display: none;"></figcaption>
@@ -380,4 +380,4 @@ thumbnail: "/images/285/img.jpg"
 <p><a href="https://youtu.be/p1otGt99Rec" rel="noopener" target="_blank">https://youtu.be/p1otGt99Rec</a></p>
 
 
-</hr></div>
+</div>

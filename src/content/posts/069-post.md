@@ -42,4 +42,4 @@ thumbnail: "/images/69/img.png"
 <hr contenteditable="false"/>
 <p><br/><br/>* 참고로:</p>
 <p>골든 글로브는 할리우드 외신 기자 협회가 주관하는 시상식이며<br/>아카데미 시상식과 함께 미국의 양대 영화상으로 꼽힌다. <br/>물론 미국의 버프로 영향력은 미국을 넘어 월드와이드 하다.</p>
-</hr></div>
+</div>

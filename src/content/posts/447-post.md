@@ -15,7 +15,7 @@ thumbnail: "/images/447/PS21040200005.jpg"
 
 <p>제가 읽은 미담들을 더 많은 사람들이 알았으면 하는 바램에 박수홍 미담을 모아보았습니다.</p>
 
-<p>박수홍 미담 모음</p>
+<h2><b>박수홍 미담 모음</b></h2>
 
 <p><figure class="imageblock alignCenter">
 

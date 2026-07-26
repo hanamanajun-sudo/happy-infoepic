@@ -105,4 +105,4 @@ thumbnail: "/images/83/img.png"
 <p>1998년 풀 몬티</p>
 <p>1997년 버드케이지</p>
 <p>1996년 아폴로13</p>
-</hr></div>
+</div>

@@ -13,7 +13,7 @@ thumbnail: "/images/62/img.png"
 
 <p>12월 15일 라이브로 햄버거&amp;라면 먹방 방송을 했어요. </p>
 
-<p><span style="background-color: #009a87;"><b><span style="color: #ffffff;"><u>방송 내용 풀어쓴 글 보기</u></span></b></span></p>
+<h3><span style="background-color: #009a87;"><b><span style="color: #ffffff;"><u>방송 내용 풀어쓴 글 보기</u></span></b></span></h3>
 <div>
 <div class="moreless-content-ignore"><figure class="imageblock floatRight" width="200">
 

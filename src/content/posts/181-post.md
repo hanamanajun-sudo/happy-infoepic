@@ -40,7 +40,7 @@ thumbnail: "/images/181/img.jpg"
 </figure></p>
 <p>연보라색 꽃은 라벤더인가요? </p>
 
-<p>스타벅스 오피셜 인스타그램 소개말</p>
+<h3>스타벅스 오피셜 인스타그램 소개말</h3>
 <blockquote>흰토끼를 따라간 앨리스♠가<br/>즐겼을 것 같은 티~ 파티<br/>⠀<br/>봄꽃을 가득 담은 MD로<br/>봄날의 티파티를 즐겨보세요.</blockquote>
 
 <h3><span style="background-color: #f6e199; color: #8a3db6;"><b>신비로운 동화 MD 상품 이미지/가격 정보</b></span></h3>
@@ -106,6 +106,4 @@ thumbnail: "/images/181/img.jpg"
 
 
 <p>-</p>
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
 </div>

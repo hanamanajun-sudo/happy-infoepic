@@ -122,4 +122,4 @@ thumbnail: "/images/155/img.jpg"
 <p>영화 콜 넷플릭스에 공개 된 것 이제 확인하고 봤는데 재밌었어요.</p>
 
 
-</hr></div>
+</div>

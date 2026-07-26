@@ -329,4 +329,4 @@ thumbnail: "/images/301/이미지_020.png"
 </figure>
 
 <p>뉴스 동영상에서 내용 발췌</p>
-</hr></div>
+</div>

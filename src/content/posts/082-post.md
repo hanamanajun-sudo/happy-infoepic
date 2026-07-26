@@ -113,4 +113,4 @@ thumbnail: "/images/82/img.jpg"
 
 
 
-</hr></div>
+</div>

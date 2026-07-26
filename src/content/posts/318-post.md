@@ -310,4 +310,4 @@ thumbnail: "/images/318/3F5938D3-58FC-4830-8D20-904B70E8DE48.jpeg"
 <figcaption></figcaption>
 </figure></p>
 
-</hr></div>
+</div>

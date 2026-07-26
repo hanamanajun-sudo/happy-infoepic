@@ -397,7 +397,6 @@ thumbnail: "/images/321/0af91bdba36945e35ef4f2f1adcb5b15.jpeg"
 
 <h3><b><span style="color: #333333;">김민경 헬스 운동하는 체육관 정보</span></b></h3>
 <p><span style="color: #333333;">양치승 체육관으로 유명한 바디스페이스</span></p>
-<p>지도는 제공되지 않습니다.</p>
 <p><span style="color: #333333;">서울특별시 강남구 역삼동 702-10 아남타워 B1</span></p>
 <p><span style="color: #333333;">24시간 헬스장으로 유명하다. </span></p>
 
@@ -412,4 +411,4 @@ thumbnail: "/images/321/0af91bdba36945e35ef4f2f1adcb5b15.jpeg"
 <p><a href="https://happy.infoepic.com/entry/김민경-쇼핑몰-어디-빅사이즈-원피스-쇼핑몰-주소">김민경 쇼핑몰 어디? (빅사이즈 원피스 쇼핑몰 주소)</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/%EA%B9%80%EB%AF%BC%EA%B2%BD-%EC%87%BC%ED%95%91%EB%AA%B0-%EC%96%B4%EB%94%94-%EB%B9%85%EC%82%AC%EC%9D%B4%EC%A6%88-%EC%9B%90%ED%94%BC%EC%8A%A4-%EC%87%BC%ED%95%91%EB%AA%B0-%EC%A3%BC%EC%86%8C" rel="noopener" target="_blank">김민경 쇼핑몰 어디? (빅사이즈 원피스 쇼핑몰 주소)</a></p>
 
-</hr></div>
+</div>

@@ -106,7 +106,7 @@ thumbnail: "/images/369/img.jpg"
 <p>그리고 진짜 명품 같고 솔직히 너무 갖고 싶네요. ㅋㅋㅋ (반지 빼고 ㅋ)</p>
 <p>속옷 브랜드도 잘 어울릴것 같은 느낌도</p>
 
-<h1>Côtes Guerang X ZICO (꼬뜨게랑 X 지코) │Teaser</h1>
+<h2>Côtes Guerang X ZICO (꼬뜨게랑 X 지코) │Teaser</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/HSv_J4QUqNU" width="860"></iframe>
 <figcaption></figcaption>
 </figure>
@@ -124,6 +124,7 @@ thumbnail: "/images/369/img.jpg"
 <figcaption></figcaption>
 </figure></p>
 
+<h3>꼬뜨게랑 인스타그램</h3>
 <p>꼬뜨게랑 인스타 주소</p>
 <p><a href="https://www.instagram.com/cotes_guerang/?hl=ko" rel="noopener" target="_blank">https://www.instagram.com/cotes_guerang/</a></p>
 
@@ -139,5 +140,5 @@ thumbnail: "/images/369/img.jpg"
 <figcaption></figcaption>
 </figure></p>
 
-<p>고뜨게랑 광고 본편은 6월 30일에 나온다고 해요. </p>
-</hr></div>
+<p>고뜨게랑 광고 본편은 6월 30일에 나온다고 해요. 과자 브랜드가 패션 아이템까지 만들어낸 이런 시도는 국내에서는 흔치 않은 케이스라 더 화제가 됐어요. 실제로 판매까지 이어진다면 국내 식품업계 마케팅 역사에 남을 만한 사례가 될 것 같고, 이런 파격적인 시도들이 앞으로도 계속 나와서 소비자들에게 즐거운 화제거리를 만들어줬으면 좋겠어요. 지코와의 협업이라는 조합도 신선해서 발표 초반부터 화제성이 확실했던 것 같아요. 앞으로 실제 출시 소식이 들리면 꼭 업데이트할게요. </p>
+</div>

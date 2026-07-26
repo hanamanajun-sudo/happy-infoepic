@@ -30,7 +30,7 @@ thumbnail: "/images/451/이미지_061.png"
 
 <blockquote>리턴 투 서울 시놉시스 <br/><span style="background-color: #ffffff; color: #000000;">프레디(박지민)는 여행차 떠난 일본행 항공편이 태풍으로 변경되자 어린 시절 프랑스로 입양된 후 처음으로 한국 땅을 밟게 된다. 언어도, 문화도 매우 낯설지만 나름의 재미를 즐기는 그녀. 하지만 자신이 진정 느끼고 원하는 건 무엇인지, 스스로를 발견해가는 길은 순탄치 않고, 결국 만나게 된 그녀의 생부(오광록)와도 서로 산더미 같은 감정의 골이 남아있다. </span><span style="background-color: #ffffff; color: #000000;"><br/></span>- 출처 다음 영화: (박성호/2022년 제27회 부산국제영화제)</blockquote>
 
-<h1>RETURN TO SEOUL | Official Trailer (2022)</h1>
+<h2>RETURN TO SEOUL | Official Trailer (2022)</h2>
 <h2><b><span style="background-color: #ffffff; color: #000000;">리턴투 서울 예고편 </span></b></h2>
 <p><span style="background-color: #ffffff; color: #000000;"><a href="https://youtu.be/oaPiUlPpRWE" rel="noopener" target="_blank">https://youtu.be/oaPiUlPpRWE</a></span></p>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/oaPiUlPpRWE" width="860"></iframe>

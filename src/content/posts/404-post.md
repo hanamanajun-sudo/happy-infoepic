@@ -158,4 +158,4 @@ thumbnail: "/images/404/img.png"
 <p>출처 - <a href="https://tewf.hometax.go.kr/websquare/websquare.html?w2xPath=/ui/wf/l/a/a/UTEWFLAA05.xml">https://tewf.hometax.go.kr/websquare/websquare.html?w2xPath=/ui/wf/l/a/a/UTEWFLAA05.xml</a></p>
 <p>관련 글: <a href="https://tewf.hometax.go.kr/websquare/websquare.html?w2xPath=/ui/wf/l/a/a/UTEWFLAA05.xml" rel="noopener" target="_blank">국세청 홈택스</a></p>
 <p>출처에서 세부 사항 확인</p>
-</hr></div>
+</div>

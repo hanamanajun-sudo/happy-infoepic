@@ -186,7 +186,4 @@ thumbnail: "/images/240/20200321_230710.png"
 <p style="line-height: 1.6;">같은 블로그 내 링크 입니다.</p>
 </div>
 </div>
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
 </div>

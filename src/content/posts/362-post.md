@@ -122,6 +122,7 @@ thumbnail: "/images/362/이미지_008.png"
 
 <figcaption></figcaption>
 </figure></p>
+<h3>결과 확인하기</h3>
 <p>약 1분 정도의 연애 능력치 분석 이후</p>
 
 <p><figure class="imageblock alignCenter">
@@ -147,9 +148,10 @@ thumbnail: "/images/362/이미지_008.png"
 <h3><b>연애 능력치 테스트 하러가기</b> ↓</h3>
 <p><a href="http://mbti.glam.am/test" rel="noopener" target="_blank">mbti.glam.am/test</a></p>
 <p>관련 글: <a href="http://mbti.glam.am/test" rel="noopener" target="_blank">연애 능력치 테스트 | 글램</a></p>
+<p>재미로 보는 테스트라 정확도에 너무 의미를 두기보다는, 나와 상대방의 연애 스타일 차이를 가볍게 이해해보는 용도로 즐기시면 좋을 것 같아요. 커플이라면 같이 해보고 결과를 비교하면서 이야기 나누는 것도 소소한 재미가 될 것 같아요. 짧은 시간 안에 부담 없이 즐길 수 있는 테스트라 심심할 때 한번 해보시길 추천해요. 결과에 너무 몰입하지 말고 가볍게 웃고 넘기는 정도로 즐기시면 돼요.</p>
 <p>이상 MBTI로 확인하는 연애유형 테스트 였어요. </p>
 
 <hr contenteditable="false">
 <p><a href="https://happy.infoepic.com/entry/MBTI-무료-성격검사-유형별-궁합-보기" rel="noopener" target="_blank">MBTI 무료 성격검사/ 유형별 궁합 보기</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/MBTI-무료-성격검사-유형별-궁합-보기" rel="noopener" target="_blank">MBTI 무료 성격검사/ 유형별 궁합 보기</a></p>
-</hr></div>
+</div>

@@ -147,7 +147,7 @@ thumbnail: "/images/266/img.jpg"
 <p><span style="color: #333333;"><span style="color: #333333;">사진 출처: 류준열 인스타그램</span></span></p>
 <p><a href="https://www.instagram.com/ryusdb/?hl=ko"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;">류준열 인스타 가기</span></span></span></a></p>
 <hr contenteditable="false">
-<h1>류준열에게 ‘당신은 어떤 사람이냐’고 물어봤다</h1>
+<h2>류준열에게 ‘당신은 어떤 사람이냐’고 물어봤다</h2>
 
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/LUYff8-3ZeA" width="860"></iframe>
 <figcaption></figcaption>
@@ -213,7 +213,7 @@ thumbnail: "/images/266/img.jpg"
 </figure></p>
 
 <p>아래에서 영상을 볼 수 있다.</p>
-<h1>[핵인싸] '프로 트래블러' 류준열 인싸력 만렙 모먼트-트래블러</h1>
+<h2>[핵인싸] '프로 트래블러' 류준열 인싸력 만렙 모먼트-트래블러</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/ZXOHv8Njh-Q" width="860"></iframe>
 <figcaption></figcaption>
 </figure>
@@ -229,4 +229,4 @@ thumbnail: "/images/266/img.jpg"
 
 
 
-</hr></div>
+</div>

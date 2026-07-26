@@ -95,7 +95,7 @@ thumbnail: "/images/384/img.png"
 <p>별다른 방송이 없어서 정보를 모아 공유 합니다. </p>
 <p>아무쪼록 피해 없기를 바래요.</p>
 
-<h1>[폭우제보] 부산 폭우로 인한 실시간 피해상황</h1>
+<h2>[폭우제보] 부산 폭우로 인한 실시간 피해상황</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/K41V4VxYHZY" width="860"></iframe>
 <figcaption></figcaption>
 </figure>

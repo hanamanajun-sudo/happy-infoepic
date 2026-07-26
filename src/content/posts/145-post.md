@@ -175,7 +175,4 @@ thumbnail: "/images/145/thumbnail.jpg"
 
 <p>두고두고 차오르고 싶을 때 보려고 모아 놨어요.</p>
 <p>여러분도 저장해 놓고 자기전에 한잔씩 하고 자세요.</p>
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-</hr></div>
+</div>

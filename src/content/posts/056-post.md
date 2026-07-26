@@ -20,14 +20,13 @@ thumbnail: "/images/56/thumbnail.jpg"
 
 <p>크리스마스에 가족들, 친구, 연인과 들으면 좋은 노래를 모아 봤어요. </p>
 
-<h1><span style="background-color: #ffc1c8;">머라이어 캐리 - All I Want for Christmas Is You</span>(얼 아이 원트 포 크리스마스 이즈 유)</h1>
+<h2><span style="background-color: #ffc1c8;">머라이어 캐리 - All I Want for Christmas Is You</span>(얼 아이 원트 포 크리스마스 이즈 유)</h2>
 <p>Mariah Carey - All I Want for Christmas Is You (Unreleased Video Footage)</p>
 <p>누가 뭐라고 해도 레전드 명곡/ 지금도 매년 크리스마스 시즌만 되면 머라이어캐리 한테 빌딩을 사주는 곡이에요.</p>
 <p>이 영상이 좀 더 특별한 이유는:</p>
 <p style="font-size: 1.25em;"><u>지금까지 공개 되지 않았던 영상을 모아 <span style="color: #333333;">최근에 공개한 버전이에요</span></u></p>
 
 <p>듣기도 하시고 시간 날 때 영상도 한번 꼭 보세요.</p>
-<h1> </h1>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/T_aiaYkcSDo" width="860"></iframe>
 <figcaption>머라이어캐리 미공개 영상과 그 노래</figcaption>
 </figure>
@@ -47,8 +46,8 @@ thumbnail: "/images/56/thumbnail.jpg"
 <p>여기 어디선가 들어봤을 전통 크리스마스 노래 모음이에요. 이거 만 틀어놔둬 더이상 찾으러 다니지 않아도 되는 </p>
 <p>보석같은 모음이니 꼭 들어보세요.</p>
 
-<h1>메리크리스마스 프롬 더 크루너스</h1>
-<h1>Merry Christmas From the Crooners (full album)</h1>
+<h2>메리크리스마스 프롬 더 크루너스</h2>
+<h2>Merry Christmas From the Crooners (full album)</h2>
 <p>*  막간 상식 크루너란? </p>
 <p>1930년대 이후에 마이크가 보급되며 속삭이듯 부드럽게 부르는 감성적 창법의 남성 가수들을 </p>
 <p>'크루너'라고 해요. 목소리 하나로 재즈 곡들을 녹여버렸던 그들의 목소리로 캐롤을 들어보세요. </p>

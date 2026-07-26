@@ -72,4 +72,4 @@ thumbnail: "/images/74/이미지_3.png"
 
 <figcaption></figcaption>
 </figure></p>
-</hr></div>
+</div>

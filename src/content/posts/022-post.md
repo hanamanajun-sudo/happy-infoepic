@@ -88,7 +88,7 @@ thumbnail: "/images/22/img.jpg"
 <tbody>
 <tr>
 <td style="width: 842.667px;">
-<p style="text-align: center;">[포포킹 관련글 보러가기]</p>
+<p style="text-align: center;">[해피로그 관련글 보러가기]</p>
 <p style="text-align: center;"><span style="background-color: #99cefa; color: #000000;"><a href="https://happy.infoepic.com/entry/람부탄-알고-먹자-효능과-부작용0" style="background-color: #99cefa; color: #000000;">철분 부족 증상 / 그리고 눈으로 확인 가능한 증상들</a></span></p>
 
 <p style="text-align: center;"><span style="background-color: #99cefa; color: #000000;"><a href="https://happy.infoepic.com/entry/람부탄-알고-먹자-효능과-부작용1" style="background-color: #99cefa; color: #000000;">철분이 부족한 원인 5가지 이유/ 해결 방법</a></span></p>
@@ -99,4 +99,4 @@ thumbnail: "/images/22/img.jpg"
 </table>
 
 
-</hr></div>
+</div>

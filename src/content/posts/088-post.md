@@ -148,4 +148,4 @@ thumbnail: "/images/88/img.jpg"
 <blockquote><b>관련 글<br/></b><b><a href="https://happy.infoepic.com/entry/스타벅스-BTS-상품-가격-출시일-정보-모음" rel="noopener" target="_blank">스타벅스, BTS 상품 가격, 출시일 정보 모음</a></b></blockquote>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4-BTS-%EC%83%81%ED%92%88-%EA%B0%80%EA%B2%A9-%EC%B6%9C%EC%8B%9C%EC%9D%BC-%EC%A0%95%EB%B3%B4-%EB%AA%A8%EC%9D%8C" rel="noopener" target="_blank">스타벅스, BTS 상품 가격, 출시일 정보 모음</a></p>
 
-</hr></div>
+</div>

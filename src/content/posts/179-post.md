@@ -179,4 +179,4 @@ thumbnail: "/images/179/img.png"
 <p style="font-size: 1.25em;"><span style="color: #333333;">것도 사실 입니다. 이런 상황에 조치를 촉구하는 언급 그리고 </span></p>
 <p style="font-size: 1.25em;"><span style="color: #333333;">이것이 계기가 되어 좀 더 살기 좋은 사회를 이뤄 가는 것이 더 좋다고 생각해요.</span></p>
 
-</hr></div>
+</div>

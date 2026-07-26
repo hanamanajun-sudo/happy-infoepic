@@ -304,4 +304,4 @@ thumbnail: "/images/315/img.jpg"
 <figcaption></figcaption>
 </figure>
 <p style="text-align: center;"> </p>
-</hr></div>
+</div>

@@ -42,7 +42,7 @@ thumbnail: "/images/157/img.png"
 <p>이 앨범은 죽은 남자친구로 받은 충격과 감정을 담아냈다고 한다.</p>
 
 
-<h1>시아 Sia - Healing Is Difficult</h1>
+<h2>시아 Sia - Healing Is Difficult</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/kDiGLyJa9qo" width="860"></iframe>
 <figcaption></figcaption>
 </figure>

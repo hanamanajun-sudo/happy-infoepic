@@ -195,4 +195,4 @@ thumbnail: "/images/454/003.png"
 <p><a href="https://happy.infoepic.com/entry/개가-먹어도-되는-과일과-야채는-구하기-쉬운-것-위주" rel="noopener" target="_blank">2023.01.10 - [반려동물 백과] - 개가 먹어도 되는 과일과 야채는? (절대 주면 안되는 과일/야채)</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/개가-먹어도-되는-과일과-야채는-구하기-쉬운-것-위주" rel="noopener" target="_blank">개가 먹어도 되는 과일과 야채는? (절대 주면 안되는 과일/야채)</a></p>
 
-</hr></div>
+</div>

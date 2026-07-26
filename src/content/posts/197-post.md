@@ -345,4 +345,4 @@ thumbnail: "/images/197/img.png"
 </div>
 </div>
 
-</hr></div>
+</div>

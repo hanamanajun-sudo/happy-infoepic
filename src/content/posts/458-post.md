@@ -39,6 +39,7 @@ thumbnail: "/images/458/rabbit-hole-poster.webp"
 <p><span style="font-family: 'Noto Serif KR'; color: #333333; text-align: center;">영어 대사는 아래에</span></p>
 <blockquote>Chapter one. Undermine people's faith in the media <br/>so we can dig out the bloody nature of the truth. <br/><br/>Chapter two. Polarize factions in society. <br/>When people stop seeing the other side as human, <br/>then human rights cease to be an obstacle. <br/><br/>Chapter three. Marginalize the intelligencia. <br/>People stop listening to experts, and they become malleable, <br/><br/>Chapter four. Now you're gonna need chapter four. <br/>Elect candidate under the guise of restoring order. <br/>Someone smart, someone charismatic, <br/>but someone who can be controlled.</blockquote>
 <p style="text-align: left;"><i>혹 번역 멋지게 해주실 분 있으면 댓에 남겨주세요.</i></p>
+<h3>정리하며</h3>
 
 <p><b>결론은 미드에 나오는 책으로 실제하는 책은 아니라고 합니다. </b></p>
 <p>그러나 너무나 요즘 우리가 보고 있는, 믿고 있거나, 한번쯤 생각해 봤음직한 내용이 언급이 되어서 실제 존재하는 책인가 궁금해지기도 했고 좀 흥미로웠습니다. 미드를 안보신 분들도 보셨으면 해서 작성해둡니다.<br/><br/></p>

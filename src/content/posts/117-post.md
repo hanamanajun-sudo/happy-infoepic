@@ -94,7 +94,4 @@ thumbnail: "/images/117/img.png"
 
 <p>방송은 사람이 많은 곳이나 회사에서는 가급적 안보시는걸 추천 드려요. ㅠㅠ</p>
 <p>MBC에서 간만에 감동적인 영상을 만들었네요..</p>
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-</hr></div>
+</div>

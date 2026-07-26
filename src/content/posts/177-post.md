@@ -2469,6 +2469,4 @@ thumbnail: "/images/177/img.jpg"
 </tbody>
 </table>
 <hr contenteditable="false"/>
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-</hr></div>
+</div>

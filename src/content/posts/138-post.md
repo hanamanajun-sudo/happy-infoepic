@@ -136,10 +136,6 @@ thumbnail: "/images/138/img.jpg"
 
 <p>해외팬들의 관심 그리고 애정도 느낄 수 있어서 좋았어요. 그런 분위기 때문에 더욱 </p>
 <p>이번 오스카 영화제의 시상식이 기대가 되고 두근거리는 마음으로 기다리고 있어요.</p>
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-
 <p><figure class="imageblock alignCenter">
 
 <img src="/images/138/img_3.jpg"/>
@@ -147,4 +143,4 @@ thumbnail: "/images/138/img.jpg"
 <figcaption></figcaption>
 </figure></p>
 
-</hr></div>
+</div>

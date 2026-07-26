@@ -151,4 +151,4 @@ thumbnail: "/images/275/이미ddd지_1.png"
 
 <hr contenteditable="false"/>
 
-</hr></div>
+</div>

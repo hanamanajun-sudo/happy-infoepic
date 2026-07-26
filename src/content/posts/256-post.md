@@ -195,47 +195,45 @@ thumbnail: "/images/256/2020051302111_0.jpg"
 </div>
 </div>
 <h3><b><span style="background-color: #c1bef9;">볼</span>빨간 사춘기 대표곡 듣기</b></h3>
-<h1>[M/V] 우주를 줄게 - 볼빨간사춘기</h1>
+<h2>[M/V] 우주를 줄게 - 볼빨간사춘기</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="480" src="https://www.youtube.com/embed/9U8uA702xrE" width="640"></iframe>
 <figcaption>카피츄 아저씨가 뇌에 인셉션 해서 미치겠네...;ㅣㅣㅣㅣㅣㅏㅏㅏㅏㅏ</figcaption>
 </figure>
 <p>시간을 돌리고 싶어 ㅠㅠ 카피츄 아저씨가 내귀에 자동재생 스피커 설치함</p>
 <hr contenteditable="false"/>
-<h1>[M/V] 좋다고 말해 - 볼빨간사춘기</h1>
+<h2>[M/V] 좋다고 말해 - 볼빨간사춘기</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/y5MAgMVwfFs" width="860"></iframe>
 <figcaption style="display: none;"></figcaption>
 </figure>
 <hr contenteditable="false"/>
-<h1>[MV] BOL4(볼빨간사춘기) _ Bom(나만, 봄)</h1>
+<h2>[MV] BOL4(볼빨간사춘기) _ Bom(나만, 봄)</h2>
 
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/AsXxuIdpkWM" width="860"></iframe>
 <figcaption style="display: none;"></figcaption>
 </figure>
 <hr contenteditable="false"/>
-<h1>[MV] BOL4(볼빨간사춘기) _ Some(썸 탈꺼야)</h1>
+<h2>[MV] BOL4(볼빨간사춘기) _ Some(썸 탈꺼야)</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="480" src="https://www.youtube.com/embed/hZmoMyFXDoI" width="640"></iframe>
 <figcaption style="display: none;"></figcaption>
 </figure>
 <hr contenteditable="false"/>
-<h1>[MV] 볼빨간사춘기(Bolbbalgan4) _#첫사랑(#First Love)</h1>
+<h2>[MV] 볼빨간사춘기(Bolbbalgan4) _#첫사랑(#First Love)</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/S3a2MFaQKBI" width="860"></iframe>
 <figcaption style="display: none;"></figcaption>
 </figure>
 
 
 <hr contenteditable="false"/>
-<h1>[MV] BOL4(볼빨간사춘기) _ Travel(여행)</h1>
+<h2>[MV] BOL4(볼빨간사춘기) _ Travel(여행)</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/xRbPAVnqtcs" width="860"></iframe>
 <figcaption style="display: none;"></figcaption>
 </figure>
 
 <hr contenteditable="false"/>
 <p>모아서 듣고 있는데 한곡 한곡이 다 슈퍼 메가 히트곡들이네요 ㅎㄷㄷㄷ</p>
-<h1>[MV] 볼빨간사춘기(BOL4) - 워커홀릭 Official M/V</h1>
+<h2>[MV] 볼빨간사춘기(BOL4) - 워커홀릭 Official M/V</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/_9Zg0Au0XGk" width="860"></iframe>
 <figcaption style="display: none;"></figcaption>
 </figure>
 <p>-</p>
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-</hr></div>
+</div>

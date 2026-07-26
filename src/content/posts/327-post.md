@@ -78,4 +78,4 @@ thumbnail: "/images/327/thumbnail.jpg"
 
 
 
-</hr></p></div>
+</p></div>

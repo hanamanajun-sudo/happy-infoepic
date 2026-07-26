@@ -42,40 +42,40 @@ thumbnail: "/images/482/에이리언_어스_티저_예고편_디즈니_0-8_scree
 <figcaption></figcaption>
 </figure></p>
 
-<p><span style="background-color: #ffc1c8;"><b>1. 프로메테우스</b></span></p>
+<h4><span style="background-color: #ffc1c8;"><b>1. 프로메테우스</b></span></h4>
 <p>2089년</p>
 <p>상황 설정: 인류의 기원 엔지니어를 찾아 다른별로 가서 탐사하는 이야기 (에일리언의 프리퀄)</p>
 
-<p><span style="background-color: #ffc1c8;"><b>2. 에일리언: 커버넌트</b></span></p>
+<h4><span style="background-color: #ffc1c8;"><b>2. 에일리언: 커버넌트</b></span></h4>
 <p>2104년</p>
 <p>상황설정: 탐사선인 커버넌트 호의 행성 탐험 중 에일리언과 만나게 되는 이야기로 프로메테우스 편에서 만들어진 에일리언 이후의 이야기</p>
 
-<p><span style="background-color: #ffc1c8;"><b>3. 에일리언 어스 </b></span></p>
+<h4><span style="background-color: #ffc1c8;"><b>3. 에일리언 어스 </b></span></h4>
 <p>2120년</p>
 <p>상황설정: 에일리언이 타고 있는 심우주 탐사선 'uscss마지노'가 지구에 불시착하면서 벌어지는 이야기</p>
 
-<p><span style="background-color: #ffc1c8;"><b>4. 에일리언</b></span></p>
+<h4><span style="background-color: #ffc1c8;"><b>4. 에일리언</b></span></h4>
 <p>2122년</p>
 <p>상황설정: 에일리언과 주인공 리플리(시고니 위버)와 첫 만남</p>
 
-<p><span style="background-color: #ffc1c8;"><b>5. 에일리언 로물루스</b></span></p>
+<h4><span style="background-color: #ffc1c8;"><b>5. 에일리언 로물루스</b></span></h4>
 <p>에일리언1과 에일리언2 사이</p>
 <p>상황설정: 주인공 리플리와 관련 없는 독립적인 이야기</p>
 
-<p><span style="background-color: #ffc1c8;"><b>6. 에일리언 2</b></span></p>
+<h4><span style="background-color: #ffc1c8;"><b>6. 에일리언 2</b></span></h4>
 <p>2179년</p>
 <p>상황설정: 리플리가 57년간의 동면에서 깨어나 군대와 함께 에일리언과 싸움</p>
 
-<p><span style="background-color: #ffc1c8;"><b>7. 에일리언3</b></span></p>
+<h4><span style="background-color: #ffc1c8;"><b>7. 에일리언3</b></span></h4>
 <p>2179년</p>
 <p>상황설정: 에일리언2에서 이어지는 이야기, 리플리가 감옥행성에 불시착하며 벌어지는 이야기</p>
 
-<p><span style="background-color: #ffc1c8;"><b>8. 에일리언4</b></span></p>
+<h4><span style="background-color: #ffc1c8;"><b>8. 에일리언4</b></span></h4>
 <p>2379년</p>
 <p>상황설정: 복제된 리플리의 이야기</p>
 
 
 <p>영화를 보는 순서는 개봉순서로 보는 것도 좋고 시간순서로 보는 것도 좋을듯 하다.</p>
-<p>개봉순서로 보면 기술의 발전과 함께 점점 고퀄리티 그리고 그간 봐왔던 사람들과 같은 감상순서로 볼수 있어서 좋은 점이 있고 시간순서대로 보는 것은 연대기 순으로 정리된 상황에서 보는걸 보는것을 선호하는 사람에게 좋을듯하다.</p>
+<p>개봉순서로 보면 기술의 발전과 함께 점점 고퀄리티 그리고 그간 봐왔던 사람들과 같은 감상순서로 볼수 있어서 좋은 점이 있고 시간순서대로 보는 것은 연대기 순으로 정리된 상황에서 보는걸 보는것을 선호하는 사람에게 좋을듯하다. 처음 입문한다면 개봉순서를, 세계관을 제대로 파악하고 싶다면 연대기 순서를 추천한다.</p>
 
 </div>

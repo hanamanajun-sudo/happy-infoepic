@@ -24,7 +24,7 @@ thumbnail: "/images/20/img.jpg"
 <p>사람에게 있어 철은 아주 중요한 녀석입니다. 철은 몸 안에 산소를 운반하고 저장에 참여하는 중요한 영양소이기 때문입니다. 중요성에 대해서 많은 연구가 있었고 이러한 결과로 우리나라에서도 철분제 제품이나 직접적인 철분 보충제가 아니더라도 철분을 첨가한 제품도 많이 있습니다. 나이가 높아질수록 철분이 부족한 경우가 많아지므로 특별히 주의가 필요하며 아래의 증상을 확인하며 자가 진단에 도움이 되었으면 합니다.</p>
 
 <h3>[철분이 부족 증상 10가지, 눈으로 확인 가능한 증상]</h3>
-<p><span style="background-color: #c1bef9;"><b>체력, 빈혈 등의 신체 기능 저하</b></span></p>
+<h4><span style="background-color: #c1bef9;"><b>체력, 빈혈 등의 신체 기능 저하</b></span></h4>
 
 <p>1.     철분 결핍에 의한 빈혈</p>
 <div>
@@ -45,7 +45,7 @@ thumbnail: "/images/20/img.jpg"
 <p>9.     어깨결림</p>
 
 
-<p><span style="background-color: #c1bef9;"><b>정신적인 부분의 증상</b></span></p>
+<h4><span style="background-color: #c1bef9;"><b>정신적인 부분의 증상</b></span></h4>
 <p><b>10.     출산 이후 철분 결핍의 악화로 정서적 불안 증상이 있을 수 있습니다.</b></p>
 <p>11.  쉽게 짜증이 난다.</p>
 <p>12.  집중력이 떨어진다. </p>
@@ -54,11 +54,11 @@ thumbnail: "/images/20/img.jpg"
 <p><b>15.  음료수 등의 얼음을 씹어 먹고 싶다. </b></p>
 <p>(다른 증상에 비해 철분 부족으로서 눈에 띄는 증세)</p>
 
-<p><span style="background-color: #c1bef9;"><b>소화기 계통의 증상</b></span></p>
+<h4><span style="background-color: #c1bef9;"><b>소화기 계통의 증상</b></span></h4>
 <p>16.  면역기능이 떨어진다.</p>
 <p>17.  식욕부진</p>
 
-<p style="font-size: 1.25em;"><span style="background-color: #c1bef9;"><b>[눈으로 보이는 증세]</b></span></p>
+<h4 style="font-size: 1.25em;"><span style="background-color: #c1bef9;"><b>[눈으로 보이는 증세]</b></span></h4>
 <p>1.     손톱의 모양이 이상 (손톱이 자주 깨지거나 도톰한 손톱이 정상이라면 옆에서 볼 때에 눌린 듯 살짝 들어간 모양)</p>
 <p>2.     흰 머리가 늘어난다.</p>
 <p>3.     눈의 아래 부분이 희게 된다.</p>
@@ -74,4 +74,4 @@ thumbnail: "/images/20/img.jpg"
 <blockquote><a href="https://happy.infoepic.com/entry/람부탄-알고-먹자-효능과-부작용2">철분 최강 음식 10가지 / 그리고 비 추천 음식</a></blockquote>
 <blockquote><a href="https://happy.infoepic.com/entry/람부탄-알고-먹자-효능과-부작용1">철분이 부족한 원인 5가지 이유/ 해결 방법</a></blockquote>
 
-</hr></div>
+</div>

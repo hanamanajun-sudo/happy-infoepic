@@ -167,4 +167,4 @@ thumbnail: "/images/267/thumbnail.jpg"
 <p>너가 원하든 원하지 않던 너는 언젠가 희생을 하게 되어있어. </p>
 
 
-</hr></div>
+</div>

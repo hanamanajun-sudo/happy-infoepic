@@ -243,11 +243,11 @@ thumbnail: "/images/287/0a426d29a361f01f7a3bf8e9e05178c7949bb8aaa3728eda91_c53db
 <p>문어다리 발로 잡고 먹는거 ㅋㅋㅋ 왜 발꼬락으로 잡고 있는건데요??ㅋㅋ</p>
 
 
-<h1>우리집에 야인이 산다....ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ</h1>
+<h2>우리집에 야인이 산다....ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="480" src="https://www.youtube.com/embed/QMidwM6BEnc" width="640"></iframe>
 <figcaption style="display: none;"></figcaption>
 </figure>
 
 
 
-</hr></div>
+</div>

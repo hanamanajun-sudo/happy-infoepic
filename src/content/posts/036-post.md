@@ -26,6 +26,7 @@ thumbnail: "/images/36/img.png"
 
 <p>근데 웃긴게 사람들 정확히 뭔지도 모르고 막 사고 있음ㅋㅋㅋㅋ</p>
 <p>나도 일단 샀음 ㅋㅋㅋㅋㅋㅋ</p>
+<h3>사람들 반응</h3>
 <table border="1" style="border-collapse: collapse; width: 100%;" width="100%">
 <tbody>
 <tr>
@@ -44,6 +45,7 @@ thumbnail: "/images/36/img.png"
 <p>ㅋㅋㅋㅋㅋ 답변도 귀여워 ㅋㅋㅋ</p>
 
 
+<h3>구매 가능한 곳</h3>
 <p>예스24</p>
 
 <p><a href="http://www.yes24.com/Product/Goods/84434768" rel="noopener" target="_blank">http://www.yes24.com/Product/Goods/84434768</a></p>
@@ -67,7 +69,7 @@ thumbnail: "/images/36/img.png"
 
 <figcaption></figcaption>
 </figure></p>
-<p><b>저자 인사말</b></p>
+<h3><b>저자 인사말</b></h3>
 <blockquote>펭-하! 저는 ‘펭수’라고 합니다. 나이는 10살이고요, EBS 연습생으로 활동하고 있뜹니다. 큰 덩치 때문에 남극에서는 쪼금 외로웠지만 우주대스타를 꿈꾸며 남극에서 한국까지 왔어여. 근데 벌써 펭수 책까지 나왔네여? 소리질뤄! 예~~!!! 저는 여러분이 저 펭수를 보면서 행복해할 때 정말 정말 진정으로 엄청 행복해여! 『오늘도 펭수 내일도 펭수』 보면서 펭수랑 매일매일 함께 웃어봐여! 웃어라! 행복해질 것이니...</blockquote>
 
 <p>유튜버로 100만을 벌써 넘고</p>

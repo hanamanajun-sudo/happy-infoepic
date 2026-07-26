@@ -162,6 +162,7 @@ thumbnail: "/images/132/img.png"
 
 <hr contenteditable="false">
 
+<h3>스타벅스 공식 인스타그램 소개 문구</h3>
 <p><span style="color: #666666;">이번 발렌타인 한정 상품을 스타벅스 오피셜 인스타그램에서 </span></p>
 <p><span style="color: #666666;">소개하는 말입니다. </span></p>
 <blockquote>사랑하는 사람에게 특별한 마음을 전해보세요.<br/>아기자기한 스타벅스 밸런타인데이 MD들이 도와줄 거예요!<br/>⠀<br/>음료를 넣으면 보라색 하트의 컬러가 변하는 시온 머그,<br/>달콤한 디저트 디자인이 아기자기한,<br/>사랑스러움을 가득 담은 스타벅스 밸런타인데이 MD로<br/>사랑하는 마음을 표현해 보세요.</blockquote>
@@ -175,7 +176,4 @@ thumbnail: "/images/132/img.png"
 
 <figcaption></figcaption>
 </figure></p>
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-</hr></div>
+</div>

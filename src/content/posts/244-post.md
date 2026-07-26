@@ -207,12 +207,4 @@ thumbnail: "/images/244/blob.jpg"
 <p>유행하던 VSCO girl과 마찬가지로</p>
 <p>해쉬태그를 달고 있는 글들도 많이 볼 수 있다.</p>
 <p>-</p>
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-
-
-
-
-
-
 </div>

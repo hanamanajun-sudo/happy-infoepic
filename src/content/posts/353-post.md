@@ -25,8 +25,6 @@ thumbnail: "/images/353/img.gif"
 <p><b>내비 검색은 “잠실자동차극장”</b></p>
 
 <h3><b><span style="color: #333333;">[ 잠실 자동차극장 </span></b><b>찾아가는길 지도 ]</b></h3>
-
-<p>지도는 제공되지 않습니다.</p>
 <h4><br/><b>[가격]</b> <br/>차량 1대당 22,000원 </h4>
 
 <h4><b>[예매 방법]</b></h4>
@@ -61,7 +59,6 @@ thumbnail: "/images/353/img.gif"
 <p><b>경기도 포천시 소흘읍 직동리 321-1</b></p>
 
 <h3><b><span style="color: #333333;">[ 잠실 자동차극장 </span></b><b>찾아가는길 지도 ]</b></h3>
-<p>지도는 제공되지 않습니다.</p>
 <p><br/><b>[가격]</b> <br/>차량 1대당 20,000원 </p>
 
 <p><b>[예매 방법]</b></p>
@@ -116,4 +113,4 @@ thumbnail: "/images/353/img.gif"
 
 
 <p>-거제 연육교 자동차극장 <a href="http://www.cinecar.co.kr">http://www.cinecar.co.kr</a></p>
-</hr></div>
+</div>

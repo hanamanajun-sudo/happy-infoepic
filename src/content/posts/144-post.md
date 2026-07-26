@@ -253,4 +253,4 @@ thumbnail: "/images/144/img.png"
 </figure></p>
 
 
-</hr></div>
+</div>

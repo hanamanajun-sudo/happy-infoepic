@@ -220,4 +220,4 @@ thumbnail: "/images/288/thumbnail.jpg"
 <p id="">가. 정기지급 : 9월말까지</p>
 <p id="">나. 기한후지급 : 신청하신 달 부터 4개월 이내</p>
 
-</hr></div>
+</div>

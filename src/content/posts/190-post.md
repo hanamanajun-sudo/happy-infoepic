@@ -51,7 +51,6 @@ thumbnail: "/images/190/img.jpg"
 <hr contenteditable="false">
 <h3><b>교촌치킨 리얼버거 파는 매장 위치</b></h3>
 <p style="font-size: 1.12em;">교촌치킨 동탄2영천점 </p>
-<p>지도는 제공되지 않습니다.</p>
 <p><br/><span style="color: #000000;">경기 화성시 지산2길 4-7 </span></p>
 <p>영업시간: <span style="color: #000000;">매일 </span><span style="color: #000000;">11:00 ~ 23:00</span></p>
 <p><span style="color: #000000;">* 매월 마지막주 월요일 휴무</span></p>
@@ -70,11 +69,6 @@ thumbnail: "/images/190/img.jpg"
 <hr contenteditable="false"/>
 <p>피드백을 받고 판매 여부를 결정하는 테스트 형식의 판매라 기간 이후에는</p>
 <p>영영 안파는 전설속의 햄버거가 될 수 있음</p>
-<p><b>맛기억 소장가치 100% </b></p>
-
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-
-
-</hr></div>
+<p><b>맛기억 소장가치 100%</b></p>
+<p>테스트 판매인 만큼 정식 출시로 이어질지는 아직 미지수지만, 한정 메뉴 특유의 희소성 때문에라도 판매 기간 안에 한 번쯤 맛보러 가볼 만한 메뉴예요. 반응이 좋으면 다른 지점으로도 확대될 가능성이 있으니 관심 있게 지켜볼 만해요. 치킨 브랜드가 내놓은 버거라는 것만으로도 궁금증을 자극하는 조합이에요.<b> </b></p>
+</div>

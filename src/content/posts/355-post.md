@@ -18,7 +18,7 @@ thumbnail: "/images/355/img.jpg"
 <p>관련 글: <a href="https://happy.infoepic.com/entry/오늘부터-운동뚱-다시보기-모음헬겔-반응-본투비-근수저-김민경" rel="noopener" target="_blank">김민경'운동뚱'다시보기 모음(+헬스人 반응)-본투비 근수저</a></p>
 <hr contenteditable="false">
 <h3><b>▶오늘부터 운동뚱 13화 </b></h3>
-<h1>척추요정 난리났네 [시켜서한다! 오늘부터 운동뚱] </h1>
+<h2>척추요정 난리났네 [시켜서한다! 오늘부터 운동뚱] </h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/q9nqkww3hw0" width="860"></iframe>
 <figcaption></figcaption>
 </figure>
@@ -26,7 +26,7 @@ thumbnail: "/images/355/img.jpg"
 <blockquote>물리치료를 하다보면 느낍니다 정말 본인에겐 별 것 아니게 느껴지겠지만.. 운동에 대한 지시를 한다고 그걸 바로바로 받아들이고 알맞은 근육을 쓰는 사람은 진짜 거의 없어요.. 특히 원래 운동을 하던 분들이 아니면 사용하는 근육부위에 대한 감 자체가 아예 없는 분들이 많아요</blockquote>
 <blockquote>진짜 필라테스 해본 사람들은 트레이너 반응이 찐이라는걸 알꺼임ㅋㅋㅋㅋㅋㅋㅋㅋ처음하는데 저정도라고?? 진짜 쫌만 배우면 대박일듯 </blockquote>
 <h3><b>▶오늘부터 운동뚱 14화 </b></h3>
-<h1>필라테스 다 D져쓰? [시켜서한다! 오늘부터 운동뚱]</h1>
+<h2>필라테스 다 D져쓰? [시켜서한다! 오늘부터 운동뚱]</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/v4LaCaDiSz4" width="860"></iframe>
 <figcaption></figcaption>
 </figure>
@@ -89,10 +89,11 @@ thumbnail: "/images/355/img.jpg"
 <figcaption></figcaption>
 </figure></p>
 <p>복근 목근육 진짜 너무 대단한것 같아요.</p>
+<p>웨이트에 이어 필라테스까지 척척 소화하는 걸 보면 확실히 타고난 운동 신경이라는 말이 아깝지 않아요. 다음 편에서는 또 어떤 종목에 도전할지 벌써 기대되네요. 헬스에 이어 필라테스까지, 종목을 가리지 않는 만능 몸치 탈출기가 매회 화제가 되는 이유가 있는 것 같아요.</p>
 <p><figure class="imageblock alignCenter">
 
 <img src="/images/355/img_1.gif"/>
 
 <figcaption></figcaption>
 </figure></p>
-</hr></div>
+</div>

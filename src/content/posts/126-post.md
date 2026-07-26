@@ -10,6 +10,7 @@ thumbnail: "/images/126/img.png"
 ---
 
 <div class="contents_style">
+<h2>빅히트, 한국어 교육 컨텐츠 제작 소식</h2>
 <p>방탄소년단이 미국 일본 외에 전세계적인 인기를 얻고 있고 BTS를 동경하는 많은 팬들은</p>
 <p>한국어를 배우기 시작한 사람이 많이 있다고 합니다. </p>
 
@@ -46,6 +47,7 @@ thumbnail: "/images/126/img.png"
 
 <figcaption></figcaption>
 </figure></p>
+<h3>이런 컨텐츠가 반가운 이유</h3>
 <p>외국 팬들이 점점 늘고 있는 Kpop 아이스트 들이 점점 늘어나고 있는데</p>
 <p>이런 노력들이 모이면 팬들도 신나고 더욱 가깝게 소통할 수 있을 것 같아요.</p>
 
@@ -143,6 +145,7 @@ thumbnail: "/images/126/img.png"
 <figcaption></figcaption>
 </figure></p>
 
+<h3>정리하며</h3>
 <p>저도 그렇고 주변에서도 영어, 일본어를 배우기 시작할 때에</p>
 <p>좋아하는 영화, 드라마, 가수가 계기가 되는 경우를 많이 봐왔어요.</p>
 

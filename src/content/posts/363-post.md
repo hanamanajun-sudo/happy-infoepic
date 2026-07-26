@@ -121,4 +121,4 @@ thumbnail: "/images/363/img.png"
 <p><a href="https://happy.infoepic.com/entry/나의-연애-유형-MBTI-테스트-하기" rel="noopener" target="_blank">[꿀팁&amp;정보 백과사전/생활팁 백과] - 나의 연애 유형 MBTI 테스트 하기</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/나의-연애-유형-MBTI-테스트-하기" rel="noopener" target="_blank">나의 연애 유형 MBTI 테스트 하기</a></p>
 
-</hr></div>
+</div>

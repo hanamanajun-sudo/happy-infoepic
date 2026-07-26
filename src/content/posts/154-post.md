@@ -148,4 +148,4 @@ thumbnail: "/images/154/img.jpg"
 <h4><b>김동준 님 참여 중인 유튜브 채널</b></h4>
 <p>관련 글: <a href="https://www.youtube.com/channel/UCmsraIftAlNcb0B5BrzdHcw" rel="noopener" target="_blank">메리 플린 크리스 마스</a></p>
 
-</hr></div>
+</div>

@@ -123,7 +123,8 @@ thumbnail: "/images/307/pic_001.jpg"
 <figcaption></figcaption>
 </figure></p>
 
-<p>아래는 청와대 라면 레시피 나온 영상입니다. </p>
+<h3>청와대 라면 레시피 영상으로 보기</h3>
+<p>아래는 청와대 라면 레시피 나온 영상입니다.</p>
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/zuU_9FAaaFI" width="860"></iframe>
 <figcaption style="display: none;"></figcaption>
 </figure>

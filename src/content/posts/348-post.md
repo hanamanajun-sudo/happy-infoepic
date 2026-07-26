@@ -349,43 +349,7 @@ thumbnail: "/images/348/img.jpg"
 <p>해당 결과에 대한</p>
 <h4><b>커뮤니티 + 유튜브 반응 모음 (참고용으로 보세요. 가독성을 위해서 축약해서 적었어요)</b></h4>
 
-<blockquote>풀무워 얇은피 맛있음, 고기보다 김치가 맛남</blockquote>
-<blockquote>비비고 수제 만두집 맛 버전 짱임</blockquote>
-<blockquote>풀무원이 존맛</blockquote>
-<blockquote>고향만두가 젤 맛남</blockquote>
-<blockquote>얇은피보다 두께가 되고 쫄깃한 감자만두가 좋아</blockquote>
-<blockquote>난 동원왕만두</blockquote>
-
-<blockquote>돌고 돌아 고향만두로 돌아옴</blockquote>
-<blockquote>우리집은 고향만두만 먹음</blockquote>
-<blockquote>올반 만두 인정, 짬뽕만두, 왕새우교자도 먹어봐</blockquote>
-<blockquote>이건 좀.. 취향차지</blockquote>
-<blockquote>풀무원 얇은피는 김치가 맛나지</blockquote>
-<blockquote>올반, 풀무원은 인정</blockquote>
+<blockquote><b>* 포스팅 읽어주셔서 감사합니다. 제가 필요한 정보가 생각나면 나중에 또 읽어 볼 수 있게 정리하고 다른분들에게도 도움되는 포스팅을 작성할 수 있도록 항상 노력하고 있어요.</b><br/><br/><b>* 쿠팡 파트너스 활동을 통해 일정액의 수수료를 제공받을 수 있어요.</b></blockquote>
 
 
-<blockquote>난 그래도 냉동만두는 비비고가 </blockquote>
-<blockquote>그냥 저 사람이 앏은피를 좋아하는듯</blockquote>
-<blockquote>참고로 동원 쭈꾸미 만두 맛있어</blockquote>
-<blockquote>올반꺼 맛있긴 함</blockquote>
-<blockquote>난 개성감자 만두가 제일 맛있어</blockquote>
-<blockquote>냉동만두계가 너무 고인물 대전이라 극 상향평준화 된 상태</blockquote>
-
-<blockquote>비비고 매운 왕교자 에어프라이어에 돌렸는데 그거 먹고 다른 만두 안보임</blockquote>
-<blockquote>올반이 신세계에서 나오는건데 만두 퀄리티가 꽤 좋음</blockquote>
-<blockquote>올반 갑자기 매출 올라서 어리둥절</blockquote>
-<blockquote>중국생활 5년 넘게 한 내 기준에서 동원 새우만두랑 CJ 상하이 샤오롱 이거 두개 괜찮음</blockquote>
-<blockquote>올반 명란군만두 좋아하는데 1위가 올반이라니.</blockquote>
-<blockquote>올반!완전 인정! 개인적으로는 올반짬뽕만두는 진심 만두갑</blockquote>
-
-<blockquote>오뚜기 XO 만두가 최애인데,,,없네요 아쉽</blockquote>
-<blockquote>고향만두 잡채만두가 제일맛잇음ㅋ</blockquote>
-<blockquote>비비고는 한섬만두가 진짠데..</blockquote>
-
-<hr contenteditable="false"/>
-
-
-<blockquote><b>* 포스팅 읽어주셔서 감사합니다. 제가 필요한 정보가 생각나면 나중에 또 읽어 볼 수 있게 정리하고 다른분들에게도 도움되는 포스팅을 작성할 수 있도록 항상 노력하고 있어요. </b><br/><br/><b>* 여러분들도 혹시 도움이 되셨다면 밑에 ♥하트 한번 눌러주시고 (로그인 필요없이 그냥 한번 꾹 누르면 되용) </b><br/><br/><b>* 또 보시고 싶으신 정보가 있다면 구독이나 즐겨찾기 한번 해주시면 간편하게 다시 와서 보실 수 있어요.  </b><br/><br/><b>* 쿠팡 파트너스 활동을 통해 일정액의 수수료를 제공받을 수 있어요.</b><br/><br/><b>* 놀러오신 분들 모두 부자 되시고 즐거운 하루 되어요~ </b></blockquote>
-
-
-</hr></div>
+</div>

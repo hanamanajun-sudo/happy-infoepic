@@ -58,7 +58,7 @@ thumbnail: "/images/340/img.gif"
 
 <figcaption></figcaption>
 </figure></p>
-<p>유통기한 대처법</p>
+<h3>유통기한 대처법</h3>
 <p>1.</p>
 <p>식품을 구입할 때 유통기한 반드시 확인</p>
 <p>2.</p>
@@ -79,7 +79,7 @@ thumbnail: "/images/340/img.gif"
 <p>도시락 구입 시 유통기한·제조연월일(제조시간) 확인</p>
 <p>10.</p>
 <p>탁주·약주·맥주 구입 시 유통기한 확인</p>
-<p>유통기한 관련 궁금증 풀이</p>
+<h3>유통기한 관련 궁금증 풀이</h3>
 <p><figure class="imageblock alignCenter">
 
 <img src="/images/340/img.png"/>

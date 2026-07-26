@@ -122,4 +122,4 @@ thumbnail: "/images/361/img.png"
 <p><span style="color: #333333;">공기, 해양, 화학물질, 미세먼지, 천문 등의 내용을 클릭하면 실시간으로 지도에 표시 됨</span></p>
 <h3> </h3>
 
-</hr></div>
+</div>

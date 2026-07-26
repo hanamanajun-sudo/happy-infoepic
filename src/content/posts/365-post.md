@@ -195,40 +195,6 @@ thumbnail: "/images/365/img.png"
 <figcaption></figcaption>
 </figure></p>
 
-<blockquote>삼성에서 방탄소년단과 함께 만든 갤럭시 S20 BTS 스페셜 에디션! <br/>갤럭시 S20 플러스 핸드폰과 버즈 플러스가 방탄소년단을 만남<br/></blockquote>
+<blockquote><b>* 포스팅 읽어주셔서 감사합니다. 제가 필요한 정보가 생각나면 나중에 또 읽어 볼 수 있게 정리하고 다른분들에게도 도움되는 포스팅을 작성할 수 있도록 항상 노력하고 있어요.</b><br/><br/><b>* 이 포스팅은 쿠팡파트너스 활동의 일환으로, 일정액의 수수료를 제공받을 수 있지만 구매자에게 추가 비용이 발생하지는 않습니다</b></blockquote>
 
-<p>참고로 아래 유튜브가 해당 포스팅에 사용한 사진의 출처이에요.</p>
-
-<h1>삼성 갤럭시 S20 BTS 스페셜 에디션 언박싱! 소우주 컨셉 G린다.. Unboxing Samsung Galaxy BTS Special Edition! (안구정화)</h1>
-
-<figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/z9gsWbC9714" width="860"></iframe>
-<figcaption></figcaption>
-</figure>
-<p>사진 이외에도 이쁜 사진 많이 있으니 가서 보길 권유~!!</p>
-
-<hr contenteditable="false">
-<p>공식 사이트 상품 이미지</p>
-<p><figure class="imageblock alignCenter">
-
-<img src="/images/365/img.webp"/>
-
-<figcaption></figcaption>
-</figure><figure class="imageblock alignCenter">
-
-<img src="/images/365/img_1.webp"/>
-
-<figcaption></figcaption>
-</figure><figure class="imageblock alignCenter">
-
-<img src="/images/365/img_2.webp"/>
-
-<figcaption></figcaption>
-</figure><figure class="imageblock alignCenter">
-
-<img src="/images/365/img_3.webp"/>
-
-<figcaption></figcaption>
-</figure></p>
-<blockquote><b>* 포스팅 읽어주셔서 감사합니다. 제가 필요한 정보가 생각나면 나중에 또 읽어 볼 수 있게 정리하고 다른분들에게도 도움되는 포스팅을 작성할 수 있도록 항상 노력하고 있어요. </b><br/><br/><b>* 여러분들도 혹시 도움이 되셨다면 밑에 ♥하트 한번 눌러주시고 (로그인 필요없이 그냥 한번 꾹 누르면 되용) </b><br/><br/><b>* 또 보시고 싶으신 정보가 있다면 구독이나 즐겨찾기 한번 해주시면 간편하게 다시 와서 보실 수 있어요.  </b><br/><br/><b>* 이 포스팅은 쿠팡파트너스 활동의 일환으로, 일정액의 수수료를 제공받을 수 있지만 구매자에게 추가 비용이 발생하지는 않습니다</b><br/><br/><b>* 놀러오신 분들 모두 부자 되시고 즐거운 하루 되어요~ </b></blockquote>
-
-</hr></div>
+</div>

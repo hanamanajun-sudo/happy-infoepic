@@ -29,9 +29,6 @@ thumbnail: "/images/299/img.png"
 
 <h3><b>이케아 천호 위치</b></h3>
 <p>현대백화점 9층</p>
-
-<p>지도는 제공되지 않습니다.</p>
-
 <h4>이케아 천호점 크기/진열 상품 구성</h4>
 <p>☞ 매장 크기 약 150평</p>
 <p>샵 윈도우와 5개의 룸셋, 1대1상담 서비스 받는 플래닝 존으로 구성</p>
@@ -139,4 +136,4 @@ thumbnail: "/images/299/img.png"
 <figcaption>프레드릭 요한손 이케아 코리아 대표</figcaption>
 </figure></p>
 
-</hr></div>
+</div>

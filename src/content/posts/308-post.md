@@ -258,7 +258,7 @@ thumbnail: "/images/308/1.jpg"
 
 <figcaption></figcaption>
 </figure></p>
-<p>가장 충격 받은 침실</p>
+<h3>가장 충격 받은 침실</h3>
 
 <p><figure class="imageblock alignCenter">
 
@@ -466,4 +466,4 @@ thumbnail: "/images/308/1.jpg"
 <p><a href="https://happy.infoepic.com/entry/오뚜기-딸-함연지-누구재산남편인스타그램-과거-정보-모음" rel="noopener" target="_blank">오뚜기 딸 함연지 누구?(재산/남편/인스타그램) 과거 정보 모음</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/오뚜기-딸-함연지-누구재산남편인스타그램-과거-정보-모음" rel="noopener" target="_blank">오뚜기 딸 함연지 누구?(재산/남편/인스타그램) 과거 정보 모음</a></p>
 <p>-</p>
-</hr></div>
+</div>

@@ -189,4 +189,4 @@ thumbnail: "/images/329/1Z2WX2N59F_1.jpg"
 
 <p><!--중간광고E--></p>
 <p><!--중간광고E--></p>
-</hr></div>
+</div>
