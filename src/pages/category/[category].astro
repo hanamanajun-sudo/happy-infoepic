@@ -13,6 +13,7 @@ export async function getStaticPaths() {
       cat,
       posts: allPosts
         .filter(p => {
+          if (p.data.noindex) return false;
           const top = topCategory(p.data.category);
           return cat.slug === 'etc' ? !top : top === cat.label;
         })

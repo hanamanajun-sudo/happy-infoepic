@@ -15,7 +15,7 @@ const categoryTop = category?.split('/')[0] || '';
 
 // Same category first, then fallback to recent posts
 const related = allPosts
-  .filter(p => p.data.slug !== currentSlug && p.data.description && p.data.description.length > 5)
+  .filter(p => p.data.slug !== currentSlug && p.data.description && p.data.description.length > 5 && !p.data.noindex)
   .sort((a, b) => {
     const aMatch = a.data.category?.split('/')[0] === categoryTop ? 1 : 0;
     const bMatch = b.data.category?.split('/')[0] === categoryTop ? 1 : 0;

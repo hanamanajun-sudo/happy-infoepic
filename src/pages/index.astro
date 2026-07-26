@@ -7,9 +7,9 @@ import { CATEGORIES, topCategory } from '../lib/categories';
 
 const allPosts = await getCollection('posts');
 
-// Sort by date descending, filter out internal test posts (no real content)
+// Sort by date descending, filter out internal test posts (no real content) and noindex posts
 const posts = allPosts
-  .filter(p => p.data.description && p.data.description.length > 5)
+  .filter(p => p.data.description && p.data.description.length > 5 && !p.data.noindex)
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
 
 const PER_PAGE = 20;

@@ -4,7 +4,7 @@ import { getCollection } from 'astro:content';
 export async function GET(context) {
   const posts = await getCollection('posts');
   const sorted = posts
-    .filter(p => p.data.description && p.data.description.length > 5)
+    .filter(p => p.data.description && p.data.description.length > 5 && !p.data.noindex)
     .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
 
   return rss({

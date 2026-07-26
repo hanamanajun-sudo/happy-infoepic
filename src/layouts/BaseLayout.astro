@@ -11,6 +11,7 @@ export interface Props {
   type?: 'website' | 'article';
   publishedTime?: string;
   tags?: string[];
+  noindex?: boolean;
 }
 
 const {
@@ -21,6 +22,7 @@ const {
   type = 'website',
   publishedTime,
   tags = [],
+  noindex = false,
 } = Astro.props;
 
 const siteUrl = 'https://happy.infoepic.com';
@@ -37,6 +39,7 @@ const fullTitle = title === '해피로그' ? title : `${title} | 해피로그`;
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonicalUrl} />
+  {noindex && <meta name="robots" content="noindex, follow" />}
 
   <!-- Open Graph -->
   <meta property="og:type" content={type} />

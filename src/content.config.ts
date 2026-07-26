@@ -12,6 +12,7 @@ const posts = defineCollection({
     numericId: z.number(),
     description: z.string().optional().default(''),
     thumbnail: z.string().optional().default(''),
+    noindex: z.boolean().optional().default(false),
   }),
 });
 

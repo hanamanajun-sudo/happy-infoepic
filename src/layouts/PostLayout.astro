@@ -15,9 +15,10 @@ export interface Props {
   thumbnail?: string;
   slug: string;
   numericId: number;
+  noindex?: boolean;
 }
 
-const { title, description, date, category, tags = [], thumbnail, slug, numericId } = Astro.props;
+const { title, description, date, category, tags = [], thumbnail, slug, numericId, noindex = false } = Astro.props;
 
 const formattedDate = new Date(date).toLocaleDateString('ko-KR', {
   year: 'numeric', month: 'long', day: 'numeric',
@@ -68,6 +69,7 @@ const jsonLd = JSON.stringify([
   type="article"
   publishedTime={isoDate}
   tags={tags}
+  noindex={noindex}
 >
   <script type="application/ld+json" set:html={jsonLd} slot="head" />
 
@@ -119,7 +121,7 @@ const jsonLd = JSON.stringify([
       <TOC />
 
       <!-- Content -->
-      <div class="post-content" data-pagefind-body>
+      <div class="post-content" data-pagefind-body={noindex ? undefined : true}>
         <slot />
       </div>
 

@@ -8,6 +8,7 @@ const allPosts = await getCollection('posts');
 
 const countByLabel = new Map<string, number>();
 for (const post of allPosts) {
+  if (post.data.noindex) continue;
   const top = topCategory(post.data.category);
   const label = categoryDef(top).label === '미분류' && !top ? '미분류' : (top || '미분류');
   countByLabel.set(label, (countByLabel.get(label) ?? 0) + 1);
