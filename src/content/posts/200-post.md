@@ -7,6 +7,7 @@ slug: "코로나-정보-사이트앱-추천Best11"
 numericId: 200
 description: "코로나 정보 사이트/앱 추천(Best11)에 대한 모든 정보를 한곳에 모았습니다. 관람 포인트와 작품의 매력, 시청 전 알아두면 좋은 정보까지 꼼꼼하게 알려드리는 완벽 가이드입니다 자세한 정보와 꿀팁을 지금 바로 확인해보세요."
 thumbnail: "/images/200/thumbnail.jpg"
+noindex: true
 ---
 
 <div class="contents_style">
@@ -75,8 +76,4 @@ thumbnail: "/images/200/thumbnail.jpg"
 <p><s><span style="color: #000000;">코로나맵 </span></s><span style="color: #000000;">&lt;- 어수선함</span><br/><s><span style="color: #000000;">https://coronamap.co.kr</span></s></p>
 <p><span style="color: #000000;"> </span></p>
 <p><s><span style="color: #000000;"><span style="color: #000000;">코로나맵 라이브</span></span></s><span style="color: #000000;"><span style="color: #000000;"> &lt;-서버 날아감</span></span><s><span style="color: #000000;"><br/><span style="color: #000000;">https://coronamap.live</span></span></s></p>
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요.<br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-
-</hr></div>
+</div>

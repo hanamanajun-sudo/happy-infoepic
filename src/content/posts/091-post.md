@@ -7,6 +7,7 @@ slug: "우한-위치-현재-상황-확진자-수-업뎃-발원지-도시-정보"
 numericId: 91
 description: "우한 위치/ 현재 상황 확진자 수 업뎃 (발원지 도시 정보) 관련 최신 정보와 상황을 상세하게 정리했습니다. 알아야 할 핵심 내용과 실생활에 도움이 되는 정보를 한곳에 모아 알려드립니다 자세한 정보를 지금 바로 확인해보세요."
 thumbnail: "/images/91/img.png"
+noindex: true
 ---
 
 <div class="contents_style">
@@ -109,4 +110,4 @@ thumbnail: "/images/91/img.png"
 <p><a href="https://happy.infoepic.com/entry/우한-2차-돌연변이-폭로-영상충격적인-중국-실제-상황">우한 2차 돌연변이 폭로 영상/충격적인 중국 실제 상황</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/%EC%9A%B0%ED%95%9C-2%EC%B0%A8-%EB%8F%8C%EC%97%B0%EB%B3%80%EC%9D%B4-%ED%8F%AD%EB%A1%9C-%EC%98%81%EC%83%81%EC%B6%A9%EA%B2%A9%EC%A0%81%EC%9D%B8-%EC%A4%91%EA%B5%AD-%EC%8B%A4%EC%A0%9C-%EC%83%81%ED%99%A9" rel="noopener" target="_blank">우한 2차 돌연변이 폭로 영상/충격적인 중국 실제 상황</a></p>
 
-</hr></div>
+</div>

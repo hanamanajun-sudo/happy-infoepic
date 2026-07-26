@@ -7,6 +7,7 @@ slug: "약국-우체국-마스크-요일제-구매-방법-5부제-판매시간"
 numericId: 210
 description: "약국, 우체국 마스크 요일제 구매 방법 (5부제 판매시간) 관련 최신 정보와 상황을 상세하게 정리했습니다. 알아야 할 핵심 내용과 실생활에 도움이 되는 정보를 한곳에 모아 알려드립니다 자세한 정보를 지금 바로 확인해보세요."
 thumbnail: "/images/210/img.jpg"
+noindex: true
 ---
 
 <div class="contents_style">
@@ -112,7 +113,4 @@ thumbnail: "/images/210/img.jpg"
 <p>관련 글: <a href="https://happy.infoepic.com/entry/코로나-정보-사이트앱-추천Best11" rel="noopener" target="_blank">코로나 정보 사이트/앱 추천(Best11)</a></p>
 <p><a href="https://happy.infoepic.com/entry/마스크-판매-정보-실시간-확인-구매-가능-사이트-이제-곧-대란-끝남" rel="noopener" target="_blank">2020/02/26 - [재난 백과] - 마스크 판매 정보 실시간 확인 (구매 가능 사이트)-이제 대란 끝남</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/마스크-판매-정보-실시간-확인-구매-가능-사이트-이제-곧-대란-끝남" rel="noopener" target="_blank">마스크 판매 정보 실시간 확인 (구매 가능 사이트)-이제 대란 끝남</a></p>
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-</hr></div>
+</div>

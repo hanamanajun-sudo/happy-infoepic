@@ -7,6 +7,7 @@ slug: "아이돌봄서비스-코로나19-대응변경-정보-요금절차"
 numericId: 193
 description: "코로나19 확산으로 인해 변경된 아이돌봄서비스의 운영 정보와 요금, 신청 절차를 상세하게 안내합니다. 개학 연기와 휴원으로 인해 돌봄 공백이 생긴 맞벌이 가정과 긴급 상황에 처한 부모님들을 위해 꼭 필요한 필수 정보만 모아 제공합니다."
 thumbnail: "/images/193/img.png"
+noindex: true
 ---
 
 <div class="contents_style">
@@ -125,8 +126,4 @@ thumbnail: "/images/193/img.png"
 <li>대표번호 : 1577-2514(위치를 기반으로 가까운 지역 자동 연결)</li>
 <li>아이돌봄 홈페이지 :<a href="https://idolbom.go.kr" rel="noopener" target="_blank">https://idolbom.go.kr</a></li>
 </ul>
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-
 </div>

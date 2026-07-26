@@ -7,6 +7,7 @@ slug: "마스크-알리미-마스크-재고-확인-이두희"
 numericId: 201
 description: "마스크 알리미 마스크 재고 확인 (이두희) 관련 최신 정보와 상황을 상세하게 정리했습니다. 알아야 할 핵심 내용과 실생활에 도움이 되는 정보를 한곳에 모아 알려드립니다 자세한 정보를 지금 바로 확인해보세요. 자세한 정보를 지금 바로 확인해보세요."
 thumbnail: "/images/201/img.jpg"
+noindex: true
 ---
 
 <div class="contents_style">
@@ -70,7 +71,4 @@ thumbnail: "/images/201/img.jpg"
 
 <p><a href="https://happy.infoepic.com/entry/지숙이-사귀는-이두희는-누구-인스타그램-지니어스-사진-모음" rel="noopener" target="_blank">2019/entry/외국인에게-알려주는-떡볶이-1편-떡볶이의-과거와-현재/28 - [트렌드 백과사전/깜짝뉴스] - 지숙이 사귀는 이두희는 누구? (인스타그램) + 지니어스 사진 모음</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/지숙이-사귀는-이두희는-누구-인스타그램-지니어스-사진-모음" rel="noopener" target="_blank">지숙이 사귀는 이두희는 누구? (인스타그램) + 지니어스 사진 모음</a></p>
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-</hr></div>
+</div>

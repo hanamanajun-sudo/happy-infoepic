@@ -7,6 +7,7 @@ slug: "긴급재난-지원금핵심-정보신청방법신청기간온라인오�
 numericId: 292
 description: "긴급재난지원금의 정확한 신청 방법과 신청 기간, 온라인과 오프라인 신청 절차를 핵심 정보만 모아 한눈에 쏙 정리했습니다. 긴급재난지원금.kr에서 본인의 지원 금액을 조회하는 방법부터 실제 수령까지 알아야 할 모든 정보를 제공합니다."
 thumbnail: "/images/292/DSe0V.jpg"
+noindex: true
 ---
 
 <div class="contents_style">
@@ -147,9 +148,5 @@ thumbnail: "/images/292/DSe0V.jpg"
 <p><a href="https://happy.infoepic.com/entry/긴급재난-지원금핵심-정보대상금액지급-수단" rel="noopener" target="_blank">2020/04/30 - [생활팁 백과] - [긴급재난 지원금]핵심 정보(대상/금액/지급 수단)</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/긴급재난-지원금핵심-정보대상금액지급-수단" rel="noopener" target="_blank">[긴급재난 지원금]핵심 정보(대상/금액/지급 수단)</a></p>
 <p><!-- 중간광고S--></p>
-
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
 <p><!--중간광고E--></p>
 </div>

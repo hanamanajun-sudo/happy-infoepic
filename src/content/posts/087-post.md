@@ -7,6 +7,7 @@ slug: "우한-폐렴-알아야-할-증상-5가지예방법-3가지"
 numericId: 87
 description: "우한 폐렴 알아야 할 증상 5가지/예방법 3가지 관련 최신 정보와 상황을 상세하게 정리했습니다. 알아야 할 핵심 내용과 실생활에 도움이 되는 유용한 정보를 알려드립니다. 필요한 모든 정보를 지금 바로 확인하고 활용해보세요."
 thumbnail: "/images/87/img.jpg"
+noindex: true
 ---
 
 <div class="contents_style">
@@ -74,4 +75,4 @@ thumbnail: "/images/87/img.jpg"
 <p><a href="https://happy.infoepic.com/entry/1월29일우한-폐렴-확진자-상황한국-일본-등-국가별신종-코로나">[1월29일]우한 폐렴 확진자 상황(한국, 일본 등 국가별)/신종 코로나</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/1%EC%9B%9429%EC%9D%BC%EC%9A%B0%ED%95%9C-%ED%8F%90%EB%A0%B4-%ED%99%95%EC%A7%84%EC%9E%90-%EC%83%81%ED%99%A9%ED%95%9C%EA%B5%AD-%EC%9D%BC%EB%B3%B8-%EB%93%B1-%EA%B5%AD%EA%B0%80%EB%B3%84%EC%8B%A0%EC%A2%85-%EC%BD%94%EB%A1%9C%EB%82%98" rel="noopener" target="_blank">[1월29일]우한 폐렴 확진자 상황(한국, 일본 등 국가별)/신종 코로나</a></p>
 
-</hr></div>
+</div>

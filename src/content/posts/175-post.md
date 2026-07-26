@@ -7,6 +7,7 @@ slug: "코로나19-심각-단계-차이점-격상-시-바뀌는-점"
 numericId: 175
 description: "코로나19 심각 단계 차이점 (격상 시 바뀌는 점) 관련 최신 정보와 상황을 상세하게 정리했습니다. 알아야 할 핵심 내용과 실생활에 도움이 되는 정보를 한곳에 모아 알려드립니다 자세한 정보를 지금 바로 확인해보세요."
 thumbnail: "/images/175/img.png"
+noindex: true
 ---
 
 <div class="contents_style">
@@ -179,6 +180,4 @@ thumbnail: "/images/175/img.png"
 
 <p><a href="https://happy.infoepic.com/entry/우한-폐렴-알아야-할-증상-5가지예방법-3가지" rel="noopener" target="_blank">'우한 폐렴' 알아야 할 증상 5가지/예방법 3가지</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/%EC%9A%B0%ED%95%9C-%ED%8F%90%EB%A0%B4-%EC%95%8C%EC%95%84%EC%95%BC-%ED%95%A0-%EC%A6%9D%EC%83%81-5%EA%B0%80%EC%A7%80%EC%98%88%EB%B0%A9%EB%B2%95-3%EA%B0%80%EC%A7%80" rel="noopener" target="_blank">'우한 폐렴' 알아야 할 증상 5가지/예방법 3가지</a></p>
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-</hr></div>
+</div>

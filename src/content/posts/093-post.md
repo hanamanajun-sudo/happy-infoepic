@@ -7,6 +7,7 @@ slug: "우한-폭로-영상충격적인-내용의-중국-상황"
 numericId: 93
 description: "우한 폭로 영상/충격적인 내용의 중국 상황 관련 최신 정보와 상황을 상세하게 정리했습니다. 알아야 할 핵심 내용과 실생활에 도움이 되는 정보를 한곳에 모아 알려드립니다. 관련 키워드: 우한, 중국상황. 자세한 정보와 꿀팁을 지금 바로 확인해보세요."
 thumbnail: "/images/93/img.png"
+noindex: true
 ---
 
 <div class="contents_style">
@@ -137,4 +138,4 @@ thumbnail: "/images/93/img.png"
 <p><a href="https://happy.infoepic.com/entry/우한-폐렴을-피해-일본으로-탈출-하는-상황">우한 폐렴을 피해 일본으로 탈출 하는 상황</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/%EC%9A%B0%ED%95%9C-%ED%8F%90%EB%A0%B4%EC%9D%84-%ED%94%BC%ED%95%B4-%EC%9D%BC%EB%B3%B8%EC%9C%BC%EB%A1%9C-%ED%83%88%EC%B6%9C-%ED%95%98%EB%8A%94-%EC%83%81%ED%99%A9" rel="noopener" target="_blank">우한 폐렴을 피해 일본으로 탈출 하는 상황</a></p>
 
-</hr></div>
+</div>

@@ -7,6 +7,7 @@ slug: "31번-확진자-대구-이동-동선-정확한-위치-정보"
 numericId: 165
 description: "31번 확진자 대구 이동 동선 (정확한 위치 정보) 관련 최신 정보와 상황을 상세하게 정리했습니다. 알아야 할 핵심 내용과 실생활에 도움이 되는 정보를 한곳에 모아 알려드립니다 자세한 정보를 지금 바로 확인해보세요."
 thumbnail: "/images/165/thumbnail.jpg"
+noindex: true
 ---
 
 <div class="contents_style">
@@ -56,7 +57,6 @@ thumbnail: "/images/165/thumbnail.jpg"
 <p style="text-align: center;">17시경</p>
 <p style="text-align: center;"><u><b>대구 수성구 소재 의료기관(새로난 한방병원) </b></u>방문하여 </p>
 <p style="text-align: center;">외래 진료, </p>
-<p>지도는 제공되지 않습니다.</p>
 <hr contenteditable="false"/>
 <p style="text-align: center;"> </p>
 <p style="text-align: center;">자차 이용하여 </p>
@@ -76,7 +76,6 @@ thumbnail: "/images/165/thumbnail.jpg"
 <p style="text-align: center;">대명로 81) 방문, </p>
 <h4 style="text-align: left;"> </h4>
 <h4 style="text-align: center;"><b>신천지 대구교회 위치, 지도</b></h4>
-<p>지도는 제공되지 않습니다.</p>
 <hr contenteditable="false"/>
 <p style="text-align: center;">9시 30분경 </p>
 <p style="text-align: center;">자차 이용하여 </p>
@@ -92,7 +91,6 @@ thumbnail: "/images/165/thumbnail.jpg"
 <p style="text-align: center;"><u><b>호텔(퀸벨호텔 8층) 방문,</b></u></p>
 <p style="text-align: center;"> </p>
 <h4 style="text-align: center;"><b>퀸벨 호텔 위치, 지도</b></h4>
-<p>지도는 제공되지 않습니다.</p>
 <hr contenteditable="false"/>
 <p style="text-align: center;">점심 식사 후 </p>
 <p style="text-align: center;">택시 이용하여 </p>
@@ -126,4 +124,4 @@ thumbnail: "/images/165/thumbnail.jpg"
 <p style="text-align: center;"> </p>
 
 
-</hr></div>
+</div>

@@ -7,6 +7,7 @@ slug: "코로나19-학교-개학-연기-정보-유초중고"
 numericId: 176
 description: "코로나19 학교 개학 연기 정보 (유,초,중,고) 관련 최신 정보와 상황을 상세하게 정리했습니다. 알아야 할 핵심 내용과 실생활에 도움이 되는 유용한 정보를 알려드립니다. 필요한 모든 정보를 지금 바로 확인하고 활용해보세요."
 thumbnail: "/images/176/img.jpg"
+noindex: true
 ---
 
 <div class="contents_style">
@@ -95,7 +96,4 @@ thumbnail: "/images/176/img.jpg"
 
 <p><a href="https://happy.infoepic.com/entry/코로나19-심각-단계-차이점-격상-시-바뀌는-점">코로나19 '심각' 단계 차이점 (격상 시 바뀌는 점)</a></p>
 <p>관련 글: <a href="https://happy.infoepic.com/entry/%EC%BD%94%EB%A1%9C%EB%82%9819-%EC%8B%AC%EA%B0%81-%EB%8B%A8%EA%B3%84-%EC%B0%A8%EC%9D%B4%EC%A0%90-%EA%B2%A9%EC%83%81-%EC%8B%9C-%EB%B0%94%EB%80%8C%EB%8A%94-%EC%A0%90" rel="noopener" target="_blank">코로나19 '심각' 단계 차이점 (격상 시 바뀌는 점)</a></p>
-
-<blockquote><b>※ 재밌게 보셨으면 밑에 ♥<span style="color: #ef5369;">하트</span>를 눌러주세요. <br/><u>로그인 필요 없이 누구나</u> 할 수 있어요. 감사합니다.</b></blockquote>
-
-</hr></div>
+</div>
