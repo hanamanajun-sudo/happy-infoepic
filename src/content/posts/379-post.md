@@ -15,7 +15,7 @@ thumbnail: "/images/379/img.png"
 <p style="text-align: center;">아시는 분은 다 알고 있는 수입 냉동피자입니다. </p>
 <p style="text-align: center;"> </p>
 
-<h1 style="text-align: center;">수입 냉동피자 강력 추천 리스토란테</h1>
+<h2 style="text-align: center;">수입 냉동피자 강력 추천 리스토란테</h2>
 
 <p><figure class="imageblock alignCenter">
 
@@ -155,7 +155,7 @@ thumbnail: "/images/379/img.png"
 <p style="text-align: center;">가격은 행사 시기에 따라 차이가 크니까 평소에 눈여겨보고 있다가 할인할 때 사두는 게 가장 좋음. 냉동실에 쟁여두고 필요할 때 꺼내 먹으면 배달 피자보다 훨씬 경제적임.</p>
 
 <hr contenteditable="false"/>
-<h1 style="text-align: center;">맛상무 홈플러스 리스토란테피자(ristorante pizza) 4종 리뷰</h1>
+<h2 style="text-align: center;">맛상무 홈플러스 리스토란테피자(ristorante pizza) 4종 리뷰</h2>
 <figure><iframe allowfullscreen="true" frameborder="0" height="360" src="https://www.youtube.com/embed/0rpLjvhfIaU" width="480"></iframe>
 <figcaption></figcaption>
 </figure>

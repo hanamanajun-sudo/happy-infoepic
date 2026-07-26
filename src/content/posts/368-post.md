@@ -100,7 +100,7 @@ thumbnail: "/images/368/img.jpg"
 </figure></p>
 
 <hr contenteditable="false"/>
-<p>여자 선물 추천</p>
+<h3>여자 선물 추천</h3>
 <hr contenteditable="false"/>
 
 <p><span style="color: #333333;">요가매트</span></p>
@@ -148,14 +148,16 @@ thumbnail: "/images/368/img.jpg"
 <figcaption></figcaption>
 </figure></p>
 
-<p><span style="letter-spacing: 0px;"><br/>남자 선물 추천</span></p>
+<p></p>
+<h3>남자 선물 추천</h3>
+<p></p>
 <p><span style="color: #333333;">블루투스마우스랑 마우스패드</span></p>
 <p>로지텍 블루투스 마우스가 1~2만원대. 재택근무 하는 사람에게 특히 유용하고 남자 선물 중에서도 실용성 최고.</p>
 
 <p><span style="color: #333333;">노트북 거치대 받침대</span></p>
 <p>1~2만원대 접이식 노트북 거치대. 목 건강 챙기는 의미로도 좋고 대학생이나 직장인 남성에게 추천.</p>
 
-<p>부모님 선물 추천</p>
+<h3>부모님 선물 추천</h3>
 <p>부모님께는 건강이나 실용성 챙기는 선물이 좋음. 핸드크림 세트는 1만원대면 어머니께 선물하기 좋고, 건강 차 세트도 부담 없는 가격에 건강까지 챙기는 선물. 책 선물은 아버지께 좋음. 브랜드 캡모자나 편한 실내화도 부모님 선물로 실용적임.</p>
 
 <p>핸드크림세트</p>

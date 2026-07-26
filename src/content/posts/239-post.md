@@ -2,7 +2,7 @@
 title: "ott 서비스 상세 종류 소개"
 date: "2020-03-21"
 updated: "2026-07-08"
-category: "미분류"
+category: "문화&연예 트렌드/영화&드라마&TV"
 tags: []
 slug: "ott-서비스-상세-종류-소개"
 numericId: 239

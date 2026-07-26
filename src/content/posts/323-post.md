@@ -2,7 +2,7 @@
 title: "제주 맛집 리스트"
 date: "2020-05-26"
 updated: "2026-07-08"
-category: "미분류"
+category: "여행&맛집 트렌드/핫플&맛집"
 tags: []
 slug: "제주-맛집-리스트"
 numericId: 323
