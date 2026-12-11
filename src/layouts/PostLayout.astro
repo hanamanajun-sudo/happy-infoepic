@@ -4,6 +4,7 @@ import TOC from '../components/TOC.astro';
 import Icons from '../components/Icons.astro';
 import ShareButtons from '../components/ShareButtons.astro';
 import RelatedPosts from '../components/RelatedPosts.astro';
+import GamePromoBanner from '../components/GamePromoBanner.astro';
 import { topCategory, categoryDef, categoryHref } from '../lib/categories';
 
 export interface Props {
@@ -127,6 +128,9 @@ const jsonLd = JSON.stringify([
 
       <!-- Share buttons -->
       <ShareButtons title={title} url={postUrl} />
+
+      <!-- 출시 게임 소개 (본문·공유 아래, 관련 글 위) -->
+      <GamePromoBanner />
 
       <!-- Related posts -->
       <RelatedPosts currentSlug={slug} category={category} />
