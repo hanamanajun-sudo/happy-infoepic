@@ -14,12 +14,17 @@ export interface Props {
   category?: string;
   tags?: string[];
   thumbnail?: string;
+  /** Raw markdown body, used to avoid rendering the same image twice. */
+  body?: string;
   slug: string;
   numericId: number;
   noindex?: boolean;
 }
 
-const { title, description, date, category, tags = [], thumbnail, slug, numericId, noindex = false } = Astro.props;
+const { title, description, date, category, tags = [], thumbnail, body, slug, numericId, noindex = false } = Astro.props;
+
+// 본문 첫 이미지가 썸네일과 같으면 레이아웃 썸네일은 렌더링하지 않는다(중복 노출 방지).
+const showThumbnail = Boolean(thumbnail && (!body || !body.includes(thumbnail)));
 
 const formattedDate = new Date(date).toLocaleDateString('ko-KR', {
   year: 'numeric', month: 'long', day: 'numeric',
@@ -112,7 +117,7 @@ const jsonLd = JSON.stringify([
         </div>
       </header>
 
-      {thumbnail && (
+      {showThumbnail && (
         <div class="post-thumbnail">
           <img src={thumbnail} alt={title} width="740" loading="eager" />
         </div>
