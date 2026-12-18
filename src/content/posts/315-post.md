@@ -60,7 +60,7 @@ thumbnail: "/images/315/img.jpg"
 <p style="text-align: center;">김태용 감독 현빈과 만추를 통해 첫만남</p>
 <p style="text-align: center;"> </p>
 <hr contenteditable="false"/>
-<p style="text-align: center;"><b>2010년 1월 12일 ~ 2010년 3월 1일</b></p>
+<p style="text-align: center;"><b>2010년 1월 12일 – 2010년 3월 1일</b></p>
 <p style="text-align: center;"><span style="color: #333333;">만추 촬영기간</span><span style="color: #333333;"> </span></p>
 <hr contenteditable="false"/>
 <p style="text-align: center;"><b>2011년 2월 </b></p>

@@ -99,7 +99,7 @@ thumbnail: "/images/347/img.png"
 
 <p><span style="color: #333333;"><span style="color: #333333;">☞ </span>덴탈 마스크 보다 비말 입자 차단 성능이 높도록 설계되어 있어요.</span></p>
 
-<p><span style="color: #333333;">☞ </span>비말 입자 차단 성능 KF기준 55%~80% 수준이에요.</p>
+<p><span style="color: #333333;">☞ </span>비말 입자 차단 성능 KF기준 55%–80% 수준이에요.</p>
 
 <p><b><span style="color: #333333;"><span style="color: #333333;">☞ </span>세균 여과효율 95%로 박테리아 효율테스트가 완료된 식약처 검증 마스크 </span></b></p>
 <p><figure class="imageblock alignCenter" width="500">

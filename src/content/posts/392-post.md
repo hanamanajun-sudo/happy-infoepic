@@ -51,11 +51,11 @@ thumbnail: "/images/392/img.png"
 <figcaption></figcaption>
 </figure></p>
 <h2><b>국민외식비 주말 시간 언제?</b></h2>
-<p>금요일 오후 4시 ~ 일요일밤 12시 까지</p>
+<p>금요일 오후 4시 – 일요일밤 12시 까지</p>
 
 
 <h2><b>국민 회식비 지원 기간</b></h2>
-<p><span style="color: #333333;">8/13~11/29일까지의 기간 중</span></p>
+<p><span style="color: #333333;">8/13–11/29일까지의 기간 중</span></p>
 <p><span style="color: #333333;"><span style="color: #333333;">* 330억원 선착순 소진 까지</span></span></p>
 
 <h2><b>국민외식비 하루에 여러번도 가능?</b></h2>

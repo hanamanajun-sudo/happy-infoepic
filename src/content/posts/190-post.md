@@ -52,7 +52,7 @@ thumbnail: "/images/190/img.jpg"
 <h3><b>교촌치킨 리얼버거 파는 매장 위치</b></h3>
 <p style="font-size: 1.12em;">교촌치킨 동탄2영천점 </p>
 <p><br/><span style="color: #000000;">경기 화성시 지산2길 4-7 </span></p>
-<p>영업시간: <span style="color: #000000;">매일 </span><span style="color: #000000;">11:00 ~ 23:00</span></p>
+<p>영업시간: <span style="color: #000000;">매일 </span><span style="color: #000000;">11:00 – 23:00</span></p>
 <p><span style="color: #000000;">* 매월 마지막주 월요일 휴무</span></p>
 
 <p><span style="color: #000000;">전화번호: 031-372-1991 (전화 잘 안받는다는 후기 좀 보입니다.)</span></p>

@@ -24,7 +24,7 @@ thumbnail: "/images/416/img.png"
 </figure></p>
 
 <h2><b>이충현 감독 몸값 다시보기 </b></h2>
-<p><span style="color: #000000;">구글 -&gt; Bargain 2015 Full Movie 검색 -&gt; 동영상 2~4페이지 사이 -&gt; 페이스북 사이트에 올라와있음</span></p>
+<p><span style="color: #000000;">구글 -&gt; Bargain 2015 Full Movie 검색 -&gt; 동영상 2–4페이지 사이 -&gt; 페이스북 사이트에 올라와있음</span></p>
 
 
 

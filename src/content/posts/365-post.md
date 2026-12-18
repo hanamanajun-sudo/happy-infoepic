@@ -163,7 +163,7 @@ thumbnail: "/images/365/img.png"
 
 <p><span style="background-color: #dddddd;"><b><span style="color: #333333;">어디서 살 수 있어요?</span></b></span></p>
 
-<p><span style="color: #333333;">갤럭시 S20+ <b>BTS에디션 탈주 </b></span><b>휴대폰 사전 구매</b>:  7월 1일 ~ 7월 7일</p>
+<p><span style="color: #333333;">갤럭시 S20+ <b>BTS에디션 탈주 </b></span><b>휴대폰 사전 구매</b>:  7월 1일 – 7월 7일</p>
 
 <p><b>출시일은</b> 7월 9일</p>
 

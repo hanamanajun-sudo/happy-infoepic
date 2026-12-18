@@ -85,30 +85,30 @@ thumbnail: "/images/288/thumbnail.jpg"
 <td colspan="2" id="" style="width: 50%; text-align: center;">
 <p>단독가구</p>
 </td>
-<td id="" style="width: 25%; text-align: center;">4 ~ 2,000만원</td>
-<td id="" style="width: 25%; text-align: center;">3 ~ 150만원</td>
+<td id="" style="width: 25%; text-align: center;">4 – 2,000만원</td>
+<td id="" style="width: 25%; text-align: center;">3 – 150만원</td>
 </tr>
 <tr id="">
 <td id="" rowspan="2" style="width: 25.2326%; text-align: center;">홑벌이가구</td>
 <td id="" style="width: 24.7674%; text-align: center;">근로장려금</td>
-<td id="" style="width: 25%; text-align: center;">4 ~ 3,000만원</td>
-<td id="" style="width: 25%; text-align: center;">3 ~ 260만원</td>
+<td id="" style="width: 25%; text-align: center;">4 – 3,000만원</td>
+<td id="" style="width: 25%; text-align: center;">3 – 260만원</td>
 </tr>
 <tr id="">
 <td id="" style="width: 24.7674%; text-align: center;">자녀장려금</td>
-<td id="" style="width: 25%; text-align: center;">4 ~ 4,000만원</td>
-<td id="" style="width: 25%; text-align: center;">50 ~ 70만원<br/>(자녀 1인당)</td>
+<td id="" style="width: 25%; text-align: center;">4 – 4,000만원</td>
+<td id="" style="width: 25%; text-align: center;">50 – 70만원<br/>(자녀 1인당)</td>
 </tr>
 <tr id="">
 <td id="" rowspan="2" style="width: 25.2326%; text-align: center;">맞벌이가구</td>
 <td id="" style="width: 24.7674%; text-align: center;">근로장려금</td>
-<td id="" style="width: 25%; text-align: center;">600 ~ 3,600만원</td>
-<td id="" style="width: 25%; text-align: center;">3 ~ 300만원</td>
+<td id="" style="width: 25%; text-align: center;">600 – 3,600만원</td>
+<td id="" style="width: 25%; text-align: center;">3 – 300만원</td>
 </tr>
 <tr id="">
 <td id="" style="width: 24.7674%; text-align: center;">자녀장려금</td>
-<td id="" style="width: 25%; text-align: center;">600 ~ 4,000만원</td>
-<td id="" style="width: 25%; text-align: center;">50 ~ 70만원<br/>(자녀 1인당)</td>
+<td id="" style="width: 25%; text-align: center;">600 – 4,000만원</td>
+<td id="" style="width: 25%; text-align: center;">50 – 70만원<br/>(자녀 1인당)</td>
 </tr>
 </tbody>
 </table>
@@ -185,17 +185,17 @@ thumbnail: "/images/288/thumbnail.jpg"
 <h3 class="tt-youtube-plugin" style="box-sizing: border-box; font-family: Arial, 돋움, Dotum, AppleGothic, sans-serif; border-width: 0px 0px 2px 10px; word-spacing: 3px; border-bottom-style: solid; border-bottom-color: #f9a19a; text-align: left; border-left-style: solid; border-left-color: #eb3472; margin: 5px 0px; letter-spacing: 1px; line-height: 1.5; border-image: initial; padding: 3px 5px;"><span style="font-size: 14pt; font-family: 맑은 고딕,sans-serif; color: #000000;"><b>근로장려금 /자녀장려금 신청기간 - 지급 시기</b></span></h3>
 <h4><b><span style="color: #333333;">■사전 신청</span></b></h4>
 
-<p><span style="color: #ee2323;"><u>2020년 4월 27일 ~ 4월 30일</u></span></p>
+<p><span style="color: #ee2323;"><u>2020년 4월 27일 – 4월 30일</u></span></p>
 
 <blockquote>사전신청은 장려금 신청기간(5.1.∼6.1.) 전에 미리 신청을 예약하는 서비스 <br/>4.27.∼ 4.30.에 신청하면 5.1.에 신청한 것으로 처리됨</blockquote>
 
 <h4><b><span style="color: #333333;">■정기 신청</span></b></h4>
-<p><span style="color: #ee2323;"><u>2020년 5월 1일 ~ 6월 1일</u></span></p>
+<p><span style="color: #ee2323;"><u>2020년 5월 1일 – 6월 1일</u></span></p>
 
 <p>-<b> 보통 9월 지급이지만 올해는 코로나로 인해 8월에 장려금 지급 예정</b></p>
 
 <h4><b><span style="color: #333333;">■기한 후 신청 </span></b></h4>
-<p><span style="color: #ee2323;"><u>2020년 6월 2일 ~ 12월 1일</u></span></p>
+<p><span style="color: #ee2323;"><u>2020년 6월 2일 – 12월 1일</u></span></p>
 
 <p>- 기간 이후 신청하면 최종 산정된 장려금의 90%만 지급 받게 됨</p>
 <p>-<b> 지급 시기는 10월 이후</b></p>

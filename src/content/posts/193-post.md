@@ -59,7 +59,7 @@ noindex: true
 
 <h2 style="box-sizing: border-box; font-family: Arial, 돋움, Dotum, AppleGothic, sans-serif; border-width: 0px 0px 2px 10px; word-spacing: 3px; border-bottom-style: solid; border-bottom-color: #9adcfa; text-align: left; border-left-style: solid; border-left-color: #03a9f4; margin: 5px 0px; letter-spacing: 1px; line-height: 1.5; border-image: initial; padding: 3px 5px;"><span style="font-size: 14pt; font-family: 맑은 고딕,sans-serif; color: #000000;"><b><span style="color: #333333;">아이돌봄 서비스 정부지원 확대가 적용되는 시간</span></b></span></h2>
 
-<blockquote><b>평일 오전 8시 ~ 오후 4시까지</b></blockquote>
+<blockquote><b>평일 오전 8시 – 오후 4시까지</b></blockquote>
 <p><span style="color: #333333;"><span style="color: #333333;">* 절차 간소화, 정부 추가지원 되는 버전은 위 날짜만</span></span></p>
 
 

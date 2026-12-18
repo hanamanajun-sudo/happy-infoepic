@@ -129,7 +129,7 @@ thumbnail: "/images/348/img.jpg"
 <p style="text-align: center;"> </p>
 <hr contenteditable="false"/>
 
-<p><span style="color: #333333;">당연히</span><span style="color: #333333;"> 1~3</span><span style="color: #333333;">위안에 들줄 알았던 </span></p>
+<p><span style="color: #333333;">당연히</span><span style="color: #333333;"> 1–3</span><span style="color: #333333;">위안에 들줄 알았던 </span></p>
 
 <p><figure class="imageblock alignCenter">
 
