@@ -26,7 +26,7 @@ thumbnail: "/images/448/edited_9F8ADF32-7615-45F0-A2CA-75AE44D28190.jpeg"
 <figcaption></figcaption>
 </figure></p>
 <p>전화번호 - 02-742-5689</p>
-<p>영업시간 - 11시30분~22시30분</p>
+<p>영업시간 - 11시30분–22시30분</p>
 
 <hr contenteditable="false">
 <h3><b>2. 무니 </b></h3>
@@ -37,7 +37,7 @@ thumbnail: "/images/448/edited_9F8ADF32-7615-45F0-A2CA-75AE44D28190.jpeg"
 
 <figcaption></figcaption>
 </figure></p>
-<p>영업시간 - 오전 11시 ~ 오후 11시까지</p>
+<p>영업시간 - 오전 11시 – 오후 11시까지</p>
 <p>전화번호 - 02-565-1592</p>
 
 <hr contenteditable="false"/>
@@ -50,7 +50,7 @@ thumbnail: "/images/448/edited_9F8ADF32-7615-45F0-A2CA-75AE44D28190.jpeg"
 
 <figcaption></figcaption>
 </figure></p>
-<p>영업시간 오전10~ 오후10시</p>
+<p>영업시간 오전10– 오후10시</p>
 <p>전화번호 - 02-542-2300</p>
 
 <hr contenteditable="false"/>
@@ -63,7 +63,7 @@ thumbnail: "/images/448/edited_9F8ADF32-7615-45F0-A2CA-75AE44D28190.jpeg"
 
 <figcaption></figcaption>
 </figure></p>
-<p>영업시간 오전11시30분 ~ 오후 9시</p>
+<p>영업시간 오전11시30분 – 오후 9시</p>
 <p>전화번호 - 02-744-5775</p>
 
 <hr contenteditable="false"/>
@@ -76,7 +76,7 @@ thumbnail: "/images/448/edited_9F8ADF32-7615-45F0-A2CA-75AE44D28190.jpeg"
 
 <figcaption></figcaption>
 </figure></p>
-<p>영업시간 오전 11시 ~ 오후 11시</p>
+<p>영업시간 오전 11시 – 오후 11시</p>
 <p>전화번호 - 070-4208-5462</p>
 
 <hr contenteditable="false"/>
@@ -89,7 +89,7 @@ thumbnail: "/images/448/edited_9F8ADF32-7615-45F0-A2CA-75AE44D28190.jpeg"
 
 <figcaption></figcaption>
 </figure></p>
-<p>영업시간 - 오후 12시 ~ 오후 9시 (금토일은 오후 10시)</p>
+<p>영업시간 - 오후 12시 – 오후 9시 (금토일은 오후 10시)</p>
 <p>전화번호 - 010-8844-1993</p>
 
 
@@ -102,7 +102,7 @@ thumbnail: "/images/448/edited_9F8ADF32-7615-45F0-A2CA-75AE44D28190.jpeg"
 
 <figcaption></figcaption>
 </figure></p>
-<p>영업시간 - 오전 8시30분 ~ 오후 9시 (토요일 오픈시간 오전 11시, 일요일 휴무)</p>
+<p>영업시간 - 오전 8시30분 – 오후 9시 (토요일 오픈시간 오전 11시, 일요일 휴무)</p>
 <p>전화번호 - 02-777-7557</p>
 
 <hr contenteditable="false"/>
@@ -115,7 +115,7 @@ thumbnail: "/images/448/edited_9F8ADF32-7615-45F0-A2CA-75AE44D28190.jpeg"
 
 <figcaption></figcaption>
 </figure></p>
-<p>영업시간 - 오전9시 ~ 오후9시</p>
+<p>영업시간 - 오전9시 – 오후9시</p>
 <p>전화번호 - 02-778-7779</p>
 
 <hr contenteditable="false"/>
@@ -129,7 +129,7 @@ thumbnail: "/images/448/edited_9F8ADF32-7615-45F0-A2CA-75AE44D28190.jpeg"
 
 <figcaption></figcaption>
 </figure></p>
-<p>영업시간 - 오전 10시 ~ 오후 6시</p>
+<p>영업시간 - 오전 10시 – 오후 6시</p>
 <p>전화번호 - 070-7774-4168</p>
 
 <hr contenteditable="false"/>

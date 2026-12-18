@@ -97,14 +97,14 @@ noindex: true
 <figcaption></figcaption>
 </figure></p>
 <p><b><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #ee2323;">▶</span>온라인으로 신청하기</span></span></span></span></span></span></span></span></span></span></b></p>
-<blockquote><b>신청 할 수 있는 사람: 세대주<br/><br/>긴급재난 지원금 신청일자:</b><span style="color: #ee2323;"> <b>5월 11일(월)</b> <b>~ 5월 31일(일)</b></span>
+<blockquote><b>신청 할 수 있는 사람: 세대주<br/><br/>긴급재난 지원금 신청일자:</b><span style="color: #ee2323;"> <b>5월 11일(월)</b> <b>– 5월 31일(일)</b></span>
 <p><b>온라인 신청절차</b></p>
 <p>1. 카드사 홈페이지 접속 -&gt; <br/>2. 신청서 입력 -&gt;</p>
 <p>3. (카드사) 신청서 접수 -&gt; <br/>4. (카드사) 사용승인 및 충전 알림(문자)</p>
 
 </blockquote>
 <p><b><b><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #ee2323;">▶<b><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;">오프라인으로 신청하기</span></span></span></span></span></span></span></span></span></span></b></span></span></span></span></span></span></span></span></span></span></span></b></b></p>
-<blockquote><b>신청 할 수 있는 사람</b>: 세대주<br/><br/><b>신청 기간</b>:<span style="color: #ee2323;"><b> 5월 18일(월) ~ 5월 31일(일)</b></span><br/><br/><b>오프라인 신청 절차: </b><br/><br/>1. 카드와 연계된 은행 창구 방문 -&gt; <br/>2. 신청서 작성 -&gt;<br/>3. (은행) 신청서 접수 -&gt; <br/>4. (은행) 사용승인 및 충전 알림(문자)</blockquote>
+<blockquote><b>신청 할 수 있는 사람</b>: 세대주<br/><br/><b>신청 기간</b>:<span style="color: #ee2323;"><b> 5월 18일(월) – 5월 31일(일)</b></span><br/><br/><b>오프라인 신청 절차: </b><br/><br/>1. 카드와 연계된 은행 창구 방문 -&gt; <br/>2. 신청서 작성 -&gt;<br/>3. (은행) 신청서 접수 -&gt; <br/>4. (은행) 사용승인 및 충전 알림(문자)</blockquote>
 
 <p><span style="color: #ee2323;"><b>아니면</b></span></p>
 
@@ -116,10 +116,10 @@ noindex: true
 <figcaption></figcaption>
 </figure></p>
 <p><b><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #006dd7;">▶</span>온라인으로 신청하기</span></span></span></span></span></span></span></span></span></span></b></p>
-<blockquote><b><b>신청 할 수 있는 사람</b><span style="color: #666666;">: 세대주</span><br/><br/>긴급재난 지원금 신청일자:</b> <span style="color: #ee2323;"><b>5월 18일(월) ~ 6월 18일(목)</b></span><br/><br/><b>온라인 신청 절차<br/></b><br/>1. 지차체 홈페이지 접속 -&gt; <br/>2. 신청서 입력 * 지급수단, 수령장소 선택 -&gt;<br/>3. (시군구) 신청서 접수 -&gt; <br/>4. (시군구) 지급 준비 알림 (문자) -&gt;<br/><b>5. 읍면동 주민센터 또는 지역금고 방문 수령</b></blockquote>
+<blockquote><b><b>신청 할 수 있는 사람</b><span style="color: #666666;">: 세대주</span><br/><br/>긴급재난 지원금 신청일자:</b> <span style="color: #ee2323;"><b>5월 18일(월) – 6월 18일(목)</b></span><br/><br/><b>온라인 신청 절차<br/></b><br/>1. 지차체 홈페이지 접속 -&gt; <br/>2. 신청서 입력 * 지급수단, 수령장소 선택 -&gt;<br/>3. (시군구) 신청서 접수 -&gt; <br/>4. (시군구) 지급 준비 알림 (문자) -&gt;<br/><b>5. 읍면동 주민센터 또는 지역금고 방문 수령</b></blockquote>
 
 <p><b><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"><span style="color: #333333;"> <span style="color: #006dd7;">▶</span>오프라인으로 신청하기</span></span></span></span></span></span></span></span></span></span></b></p>
-<blockquote><b><b>신청 할 수 있는 사람</b><span style="color: #666666;">: 세대주, 세대원, 대리인<br/></span><br/><br/>긴급재난 지원금 신청 기간:</b> <b><span style="color: #ee2323;">5월 18일(월) ~ 6월 18일(목)</span></b><br/><br/>
+<blockquote><b><b>신청 할 수 있는 사람</b><span style="color: #666666;">: 세대주, 세대원, 대리인<br/></span><br/><br/>긴급재난 지원금 신청 기간:</b> <b><span style="color: #ee2323;">5월 18일(월) – 6월 18일(목)</span></b><br/><br/>
 <p><b>오프라인 신청 절차</b></p>
 <p>1. 주소지 관할 읍면동 주미센터 또는 지정 지역금고 은행 방문 -&gt;</p>
 <p>2. 신청서 작성 * 지급수단, 수령장소 선택 -&gt;</p>
@@ -169,7 +169,7 @@ noindex: true
 <p><!--중간 얇은 광고 시작--></p>
 <!-- 포포킹-디스플레이-얇은-중간광고 -->
 
-<h3>대상자 조회 5월 4일 ~ 6월 18일 까지</h3>
+<h3>대상자 조회 5월 4일 – 6월 18일 까지</h3>
 
 <p>세대주 여부와 세대원, 금액을 확인 가능</p>
 

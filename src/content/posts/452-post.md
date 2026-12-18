@@ -39,7 +39,7 @@ thumbnail: "/images/452/다운로드_7.jfif"
 <ul style="list-style-type: disc;">
 <li>안쪽에 75% 붉은 붉은 빛이 돈다.</li>
 <li>온도가 낮게 조리가 된거지 레어가 생고기도 아니고 육즙이 핏물도 아니라고 한다.</li>
-<li>고기 중안 부분 온도 - 49~53도 </li>
+<li>고기 중안 부분 온도 - 49–53도 </li>
 <li>* 레어를 처음 먹어보는 사람은 미디엄이나 미디엄레어를 먼저 먹어보고 차차 내려가 보도록 하자</li>
 </ul>
 
@@ -49,21 +49,21 @@ thumbnail: "/images/452/다운로드_7.jfif"
 <ul style="list-style-type: disc;">
 <li>안에 50% 붉은 혹은 핑크 빛이 돈다. </li>
 <li>육즙이 많습니다.</li>
-<li>고기 중안 부분 온도 - 54~58도 </li>
+<li>고기 중안 부분 온도 - 54–58도 </li>
 </ul>
 
 <h2><b>미디엄<b> 고기 상태 설명</b></b></h2>
 
 <ul style="list-style-type: disc;">
 <li>안쪽에 25%정도 핑크 빛이 돈다.</li>
-<li>고기 중안 부분 온도 - 59~62도</li>
+<li>고기 중안 부분 온도 - 59–62도</li>
 <li>최근 한국인이 선호하는 상태라고 한다.<br/><br/></li>
 </ul>
 <h2><b>미디엄 웰던 고기 상태 설명</b></h2>
 
 <ul style="list-style-type: disc;">
 <li>아주 얇게 핑크 빛이 돈다</li>
-<li>고기 중안 부분 온도 - 63~66도</li>
+<li>고기 중안 부분 온도 - 63–66도</li>
 <li>전통적으로 한국인이 선호하는 상태라고 한다.</li>
 </ul>
 
@@ -72,7 +72,7 @@ thumbnail: "/images/452/다운로드_7.jfif"
 <ul style="list-style-type: disc;">
 <li>핑크 빛이 없게 완전히 익힌 상태</li>
 <li>고기 부위나 고기 등급에 따라 너무 익히면 고기가 딱딱해진다.</li>
-<li>고기 중안 부분 온도 - 67~68도</li>
+<li>고기 중안 부분 온도 - 67–68도</li>
 </ul>
 <hr contenteditable="false">
 

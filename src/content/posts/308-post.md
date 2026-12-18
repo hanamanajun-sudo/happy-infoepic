@@ -383,7 +383,7 @@ thumbnail: "/images/308/1.jpg"
 
 <figcaption></figcaption>
 </figure></p>
-<p>퇴근하고 1~2시간 공부를 안다고요??????????</p>
+<p>퇴근하고 1–2시간 공부를 안다고요??????????</p>
 <p><figure class="imageblock alignCenter">
 
 <img src="/images/308/64.jpg"/>

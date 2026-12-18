@@ -21,19 +21,19 @@ thumbnail: "/images/88/img.jpg"
 </figure></p>
 
 <h2><span style="background-color: #c1bef9;"><b>2020년 BTS 미국 투어 일정     </b></span></h2>
-<p>4월 25~26일 캘리포니아 리바이스 스타디움 (68,500석)</p>
-<p>5월 2~3일 LA 로즈볼 스타디움 (90,000석)</p>
-<p>5월 9~10일 텍사스 코튼보울 스타디움 (92,100석)</p>
+<p>4월 25–26일 캘리포니아 리바이스 스타디움 (68,500석)</p>
+<p>5월 2–3일 LA 로즈볼 스타디움 (90,000석)</p>
+<p>5월 9–10일 텍사스 코튼보울 스타디움 (92,100석)</p>
 <p>5월 14일 플로리다 캠핑 월드 스타디움 (65,000석)</p>
 <p>5월 17일 조지아 아틀란타 바비도드 스타디움 (55,000석)</p>
-<p>5월 23~24일 미국 뉴저지 메트라이프 스타디움 (82,500석)</p>
+<p>5월 23–24일 미국 뉴저지 메트라이프 스타디움 (82,500석)</p>
 <p>5월 27일 메릴랜드 페덱스 필드 (82,000석)</p>
-<p>5월 30~31일 캐나다 토론토 로저스 센터 (49,000석)</p>
-<p>6월 5~6일 시카고 솔져 필드 (61,000석)</p>
+<p>5월 30–31일 캐나다 토론토 로저스 센터 (49,000석)</p>
+<p>6월 5–6일 시카고 솔져 필드 (61,000석)</p>
 
 
 <h2><span style="background-color: #c1bef9;"><b>BTS 공연하는 스타디움 세부 정보</b></span></h2>
-<p>공연일: 4월 25~26일</p>
+<p>공연일: 4월 25–26일</p>
 <h4><b>캘리포니아 리바이스 스타디움 </b></h4>
 <p>(68,500석)</p>
 <p><figure class="imageblock alignCenter" width="600">
@@ -44,7 +44,7 @@ thumbnail: "/images/88/img.jpg"
 </figure></p>
 
 <hr contenteditable="false">
-<p><span style="color: #333333;">공연일: </span>5월 2~3일</p>
+<p><span style="color: #333333;">공연일: </span>5월 2–3일</p>
 <h4><b>LA 로즈볼 스타디움 </b></h4>
 <p>(90,000석)</p>
 <p style="text-align: center;">2019년 방탄 공연 움짤</p>
@@ -55,7 +55,7 @@ thumbnail: "/images/88/img.jpg"
 <figcaption></figcaption>
 </figure></p>
 <hr contenteditable="false"/>
-<p><span style="color: #333333;">공연일: </span>5월 9~10일</p>
+<p><span style="color: #333333;">공연일: </span>5월 9–10일</p>
 <h4><b>텍사스 코튼보울 스타디움 </b></h4>
 <p>(92,100석)</p>
 <p><figure class="imageblock alignCenter" width="600">
@@ -86,7 +86,7 @@ thumbnail: "/images/88/img.jpg"
 <figcaption></figcaption>
 </figure></p>
 <hr contenteditable="false"/>
-<p><span style="color: #333333;">공연일: </span>5월 23~24일</p>
+<p><span style="color: #333333;">공연일: </span>5월 23–24일</p>
 <h4><b>미국 뉴저지 메트라이프 스타디움 </b></h4>
 <p>(82,500석)</p>
 <p>2019년 방탄 공연 때 </p>
@@ -107,7 +107,7 @@ thumbnail: "/images/88/img.jpg"
 <figcaption></figcaption>
 </figure></p>
 <hr contenteditable="false"/>
-<p><span style="color: #333333;">공연일: </span>5월 30~31일</p>
+<p><span style="color: #333333;">공연일: </span>5월 30–31일</p>
 <h4><b>캐나다 토론토 로저스 센터 </b></h4>
 <p>(49,000석)</p>
 <p>류현진 선수 홈구장</p>
@@ -118,7 +118,7 @@ thumbnail: "/images/88/img.jpg"
 <figcaption></figcaption>
 </figure></p>
 <hr contenteditable="false"/>
-<p><span style="color: #333333;">공연일: </span>6월 5~6일</p>
+<p><span style="color: #333333;">공연일: </span>6월 5–6일</p>
 <h4><b>시카고 솔져 필드 </b></h4>
 <p>(61,000석)</p>
 <p><figure class="imageblock alignCenter">

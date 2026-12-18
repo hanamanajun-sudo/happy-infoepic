@@ -322,7 +322,7 @@ thumbnail: "/images/301/이미지_020.png"
 <p>뉴스는 후원금을 냈던 구독자들이 후원금과 운영수익, 매달 수천만원대의 돈을 어디 사용했는가에 대한</p>
 <p>질문을 던지는 내용입니다. </p>
 <blockquote>[B씨 / 동료 수의대생] “후원금들이 자신의 사비로 쓰이는 것을 목격했어요. 벤츠를 아예 샀고 포르셰를 (운영자) 두 명이서 계약을 하고."</blockquote>
-<blockquote>[B씨 / 동료 수의대생] “월 (수익이) 3천만~4천만 원이었고, 2억 5천(만원)까지가 전체 수익이었고요. 후원금액은 (최소) 약 1천만 원 정도로 알고 있어요.”</blockquote>
+<blockquote>[B씨 / 동료 수의대생] “월 (수익이) 3천만–4천만 원이었고, 2억 5천(만원)까지가 전체 수익이었고요. 후원금액은 (최소) 약 1천만 원 정도로 알고 있어요.”</blockquote>
 
 <figure><iframe allowfullscreen="true" frameborder="0" height="484" src="https://www.youtube.com/embed/q5PF-0oOdC8" width="860"></iframe>
 <figcaption style="display: none;"></figcaption>

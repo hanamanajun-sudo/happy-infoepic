@@ -14,7 +14,7 @@ thumbnail: "/images/82/img.jpg"
 <p>출시 하는 MD , 푸드 종류, 출시 일, 가격 등의 정보를 모아서 정리하고 공유해요.</p>
 
 <h3><span style="background-color: #c1bef9;"><b>스타벅스와 BTS의 한정판매 기간 </b></span></h3>
-<p>1월 21일 ~ 2월 6일 까지</p>
+<p>1월 21일 – 2월 6일 까지</p>
 
 <hr contenteditable="false">
 

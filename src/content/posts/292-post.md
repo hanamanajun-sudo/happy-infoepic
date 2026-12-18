@@ -50,7 +50,7 @@ noindex: true
 <h4 style="text-align: center;"><span style="color: #ee2323;">▶</span>온라인으로 신청하기</h4>
 <p style="text-align: center;"><b>☞</b><span style="color: #333333;"><b> 신청인:</b> 세대주</span></p>
 <p style="text-align: center;"> </p>
-<p style="text-align: center;"><b>☞</b> <b>긴급재난 지원금 신청기간:</b> 5월 11일 ~ 5월 31일</p>
+<p style="text-align: center;"><b>☞</b> <b>긴급재난 지원금 신청기간:</b> 5월 11일 – 5월 31일</p>
 <p style="text-align: center;"> </p>
 <p style="text-align: center;"><span style="color: #333333;">☞ </span><b>온라인 신청 절차</b></p>
 <p style="text-align: center;">카드사 홈페이지 접속 -&gt; 신청서 입력 -&gt;</p>
@@ -61,7 +61,7 @@ noindex: true
 <h4 style="text-align: center;"><span style="color: #ee2323;">▶</span>오프라인으로 신청하기</h4>
 <p style="text-align: center;"><b>☞</b><span style="color: #333333;"><b> 신청인:</b> 세대주</span></p>
 <p style="text-align: center;"> </p>
-<p style="text-align: center;"><b>☞ 신청기간 : 5월 18일 ~ 5월 31일</b></p>
+<p style="text-align: center;"><b>☞ 신청기간 : 5월 18일 – 5월 31일</b></p>
 <p style="text-align: center;"> </p>
 <p style="text-align: center;"><span style="color: #333333;">☞ <b>오프</b></span><b>라인 신청 절차</b></p>
 <p style="text-align: center;">카드와 연계된 은행 창구 방문 -&gt; 신청서 작성 -&gt;</p>
@@ -78,7 +78,7 @@ noindex: true
 <h4 style="text-align: center;"><span style="color: #006dd7;">▶</span>온라인으로 신청하기<span style="overflow: hidden; line-height: 0px;"></span></h4>
 <p style="text-align: center;"><b>☞</b><span style="color: #333333;"><b> 신청인:</b> 세대주</span></p>
 <p style="text-align: center;"> </p>
-<p style="text-align: center;"><b>☞</b> <b>긴급재난 지원금 신청기간:</b> 5월 18일 ~ 6월 18일</p>
+<p style="text-align: center;"><b>☞</b> <b>긴급재난 지원금 신청기간:</b> 5월 18일 – 6월 18일</p>
 <p style="text-align: center;"> </p>
 <p style="text-align: center;"><span style="color: #333333;">☞ </span><b>온라인 신청 절차</b></p>
 <p style="text-align: center;">지차체 홈페이지 접속 -&gt; 신청서 입력 * 지급수단, 수령장소 선택 -&gt;</p>
@@ -89,7 +89,7 @@ noindex: true
 
 <p style="text-align: center;"><b>☞</b><span style="color: #333333;"><b> 신청인:</b> 세대주, 세대원, 대리인</span></p>
 <p style="text-align: center;"> </p>
-<p style="text-align: center;"><span style="overflow: hidden; line-height: 0px;"><b>☞</b> <b>긴급재난 지원금 신청기간:</b> 5월 18일 ~ 6월 18일</span></p>
+<p style="text-align: center;"><span style="overflow: hidden; line-height: 0px;"><b>☞</b> <b>긴급재난 지원금 신청기간:</b> 5월 18일 – 6월 18일</span></p>
 <p style="text-align: center;"> </p>
 <p style="text-align: center;"><span style="color: #333333;">☞ </span><b>오프라인 신청 절차</b></p>
 <p style="text-align: center;">주소지 관할 읍면동 주미센터 또는 지정 지역금고 은행 방문 -&gt;</p>
@@ -110,7 +110,7 @@ noindex: true
 
 <h3 class="tt-youtube-plugin" style="box-sizing: border-box; font-size: 14px; font-family: Arial, 돋움, Dotum, AppleGothic, sans-serif; border-right-width: 0px; word-spacing: 3px; border-bottom: rgba(165, 215, 167, 1) 2px solid; text-align: left; border-left: rgba(76, 175, 80, 1) 10px solid; margin: 5px 0px; letter-spacing: 1px; line-height: 1.5; border-top-width: 0px; border-image: initial; padding: 3px 5px 3px 5px;"><span style="font-size: 14pt; font-family: 맑은 고딕,sans-serif; color: #000000;">고령, 장애인 거주자의 경우 찾아가는 절차 시행</span></h3>
 <p style="text-align: center;"> </p>
-<p style="text-align: center;"><b>☞기간</b>: 5월 18일 ~ 6월 18일</p>
+<p style="text-align: center;"><b>☞기간</b>: 5월 18일 – 6월 18일</p>
 <p style="text-align: center;"> </p>
 <p style="text-align: center;"><b>☞대상:</b> 고령, 장애인이 혼자 거주(다른 가구원이 있을 경우 제한)</p>
 <p style="text-align: center;"> </p>

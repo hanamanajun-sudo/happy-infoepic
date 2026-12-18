@@ -81,7 +81,7 @@ noindex: true
 <p style="text-align: center;">자차 이용하여 </p>
 <p style="text-align: center;"><u><b>수성구 소재 의료기관(새로난한방병원)</b></u>으로 이동</p>
 <hr contenteditable="false"/>
-<h4 style="text-align: center;"><br/><span style="color: #ee2323;"><b>(2월 10~14일) </b></span></h4>
+<h4 style="text-align: center;"><br/><span style="color: #ee2323;"><b>(2월 10–14일) </b></span></h4>
 <p style="text-align: center;">대구 수성구 소재 <b><u>의료기관(새로난한방병원)</u></b> <span style="background-color: #f6e199; color: #8a3db6;"><b>입원 중</b></span></p>
 <hr contenteditable="false"/>
 <h4 style="text-align: center;"><br/><span style="color: #ee2323;"><b>(2월 15일) </b></span></h4>

@@ -151,7 +151,7 @@ thumbnail: "/images/260/img.jpg"
 
 <figcaption></figcaption>
 </figure></p>
-<p>9. 끓어오르기 시작하면 쫄면을 넣고 1~2분 정도 더 끓여줘요. </p>
+<p>9. 끓어오르기 시작하면 쫄면을 넣고 1–2분 정도 더 끓여줘요. </p>
 <p><figure class="imageblock alignCenter">
 
 <img src="/images/260/img_7.png"/>

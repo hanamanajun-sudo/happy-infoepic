@@ -42,13 +42,13 @@ thumbnail: "/images/379/img.png"
 <p style="text-align: center;"> </p>
 
 <h3 style="text-align: center;">가격</h3>
-<p style="text-align: center;">- 개당 3,990원~4,500원 선으로 부담 없는 가격</p>
+<p style="text-align: center;">- 개당 3,990원–4,500원 선으로 부담 없는 가격</p>
 <p style="text-align: center;">- 홈플러스에서 3개에 9,900원 행사 자주 함 (개당 3,300원)</p>
 <p style="text-align: center;">- 코스트코에서 1개 3,995원, 2개 7,990원으로 대량 구매 가능</p>
-<p style="text-align: center;">- 이마트는 개당 4,200원~4,500원 선으로 다른 마트보다 조금 비싼 편</p>
+<p style="text-align: center;">- 이마트는 개당 4,200원–4,500원 선으로 다른 마트보다 조금 비싼 편</p>
 
 <h3 style="text-align: center;">피자 양</h3>
-<p style="text-align: center;">- 1개 무게 약 320~340g으로 혼밥용으로 딱 적당한 사이즈</p>
+<p style="text-align: center;">- 1개 무게 약 320–340g으로 혼밥용으로 딱 적당한 사이즈</p>
 <p style="text-align: center;">- 잘먹는 사람은 한번에 혼자 먹을 수 있는 정도</p>
 <p style="text-align: center;">- 조금 먹는 사람이면 두번에 나눠 먹을 정도 (반씩 나눠서 에어프라이어에 구워도 OK)</p>
 <p style="text-align: center;"> </p>
@@ -65,12 +65,12 @@ thumbnail: "/images/379/img.png"
 <p style="text-align: center;"> </p>
 
 <p style="text-align: center;"><b>오븐 조리법:</b></p>
-<p style="text-align: center;">오븐 180도로 예열한 다음 냉동된 상태 그대로 넣어서 6~8분 구워주면 끝. 윗면이 노릇해질 때까지 기다렸다가 꺼내면 바삭한 식감을 즐길 수 있음.</p>
+<p style="text-align: center;">오븐 180도로 예열한 다음 냉동된 상태 그대로 넣어서 6–8분 구워주면 끝. 윗면이 노릇해질 때까지 기다렸다가 꺼내면 바삭한 식감을 즐길 수 있음.</p>
 <p style="text-align: center;"> </p>
 
 <p style="text-align: center;"><b>에어프라이어 조리법:</b></p>
-<p style="text-align: center;">에어프라이어 180도에서 6~8분 조리 (기종에 따라 시간 조절 필요)</p>
-<p style="text-align: center;">- 겉바속촉을 원한다면 200도에서 5~6분 짧게 구워도 좋음</p>
+<p style="text-align: center;">에어프라이어 180도에서 6–8분 조리 (기종에 따라 시간 조절 필요)</p>
+<p style="text-align: center;">- 겉바속촉을 원한다면 200도에서 5–6분 짧게 구워도 좋음</p>
 <p style="text-align: center;">- 에어프라이어 바닥에 종이호일 깔면 치즈가 흘러내려도 청소하기 편함</p>
 <p style="text-align: center;">- 절대 냉동 상태에서 바로 넣을 것 (해동하면 물 생기고 퍼짐)</p>
 <p style="text-align: center;"> </p>
@@ -147,10 +147,10 @@ thumbnail: "/images/379/img.png"
 <hr contenteditable="false"/>
 <h2 style="text-align: center;">가격 비교 총정리</h2>
 <hr contenteditable="false"/>
-<p style="text-align: center;">- 홈플러스: 개당 약 3,990~4,200원, 행사 시 3개 9,900원 (가장 저렴)</p>
+<p style="text-align: center;">- 홈플러스: 개당 약 3,990–4,200원, 행사 시 3개 9,900원 (가장 저렴)</p>
 <p style="text-align: center;">- 코스트코: 개당 3,995원 (대량 구매 가능, 2개 묶음 판매)</p>
-<p style="text-align: center;">- 이마트: 개당 4,200~4,500원 (가장 비싸지만 재고가 가장 안정적인 편)</p>
-<p style="text-align: center;">- 온라인(쿠팡): 개당 3,990~4,500원, 로켓프레시 배송 가능</p>
+<p style="text-align: center;">- 이마트: 개당 4,200–4,500원 (가장 비싸지만 재고가 가장 안정적인 편)</p>
+<p style="text-align: center;">- 온라인(쿠팡): 개당 3,990–4,500원, 로켓프레시 배송 가능</p>
 <p style="text-align: center;"> </p>
 <p style="text-align: center;">가격은 행사 시기에 따라 차이가 크니까 평소에 눈여겨보고 있다가 할인할 때 사두는 게 가장 좋음. 냉동실에 쟁여두고 필요할 때 꺼내 먹으면 배달 피자보다 훨씬 경제적임.</p>
 

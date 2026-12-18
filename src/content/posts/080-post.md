@@ -65,13 +65,13 @@ thumbnail: "/images/80/이미지_28.png"
 
 
 <h3><b><span style="background-color: #f6e199;">홍철 책빵 가게 영업시간:  </span></b></h3>
-<p><s>낮 12시 ~ 저녁 8시 </s></p>
+<p><s>낮 12시 – 저녁 8시 </s></p>
 
 <p>이였는데 가 오픈 때 조기에 빵이 매진 되어서 그런지 시간을 바꿔 올리심</p>
 <p>아래가 최신 정보 - (2020/01/17 업뎃)</p>
 
 <p><span style="color: #ee2323;">2020년 1월 18일 토요일 (오픈)</span></p>
-<p><span style="color: #ee2323;"><b>낮 12시 ~ 저녁 6시</b></span></p>
+<p><span style="color: #ee2323;"><b>낮 12시 – 저녁 6시</b></span></p>
 
 <hr contenteditable="false">
 

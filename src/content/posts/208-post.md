@@ -60,7 +60,7 @@ thumbnail: "/images/208/img.png"
 
 <p style="font-size: 1.25em;"><b>2. 물 500ml와 치킨스톡 한스푼을 넣고 끓인다.</b></p>
 
-<p style="font-size: 1.25em;"><b>3. 밥 한공기를 넣고 중불에서 3~4분간 끓여 밥알을 푼다.</b></p>
+<p style="font-size: 1.25em;"><b>3. 밥 한공기를 넣고 중불에서 3–4분간 끓여 밥알을 푼다.</b></p>
 
 <p style="font-size: 1.25em;"><b>4. 계란 두개를 풀어 넣고 소금으로 간을 맞춘 뒤 1분 더 끓인다.</b></p>
 

@@ -87,8 +87,8 @@ thumbnail: "/images/299/img.png"
 
 <h3><b>이케아 천호점 영업시간</b></h3>
 <p><b>영업시간</b></p>
-<p>월~목 10:30-20:00</p>
-<p>금~일 10:30-20:30 </p>
+<p>월–목 10:30-20:00</p>
+<p>금–일 10:30-20:30 </p>
 <p>* 휴무일, 영업시간은 현대백과점 천호점과 동일</p>
 
 
@@ -127,7 +127,7 @@ thumbnail: "/images/299/img.png"
 <p><span style="background-color: #f6e199;"><u><b>오픈 기념 이벤트 중이네요. </b></u></span></p>
 
 <p style="text-align: center;">이케아 사전 예약 / 오픈 이벤트 내용</p>
-<blockquote><b>지금 IKEA 플래닝 스튜디오 사전 예약하고, 오픈 기념 혜택을 만나보세요!<br/></b>60만원 이상 구매시: IKEA 장바구니와 베개 2개 증정 <br/>120만원 이상 구매 시: IKEA 장바구니와 베개 2개, 이불 증정 <br/>오퍼 기간: 4월 30일 ~ 5월 21일 (재고 소진 시 조기 종료)</blockquote>
+<blockquote><b>지금 IKEA 플래닝 스튜디오 사전 예약하고, 오픈 기념 혜택을 만나보세요!<br/></b>60만원 이상 구매시: IKEA 장바구니와 베개 2개 증정 <br/>120만원 이상 구매 시: IKEA 장바구니와 베개 2개, 이불 증정 <br/>오퍼 기간: 4월 30일 – 5월 21일 (재고 소진 시 조기 종료)</blockquote>
 
 <p><figure class="imageblock alignCenter">
 
