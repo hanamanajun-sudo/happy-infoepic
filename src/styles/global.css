@@ -155,6 +155,28 @@ img {
   scroll-margin-top: 5rem;
 }
 
+/* 빌드 때 제목 단계만 승격된 소제목 (h3→h2, h4→h3 등).
+   태그는 H2·H3로 올렸지만 화면 모양은 원래 단계(h3·h4)와 같게 둔다. */
+.post-content [data-promoted-heading="3"] {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--color-accent);
+  margin: 1.6rem 0 0.75rem;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.post-content [data-promoted-heading="4"] {
+  font-family: inherit;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 1.25rem 0 0.5rem;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
 .post-content figure {
   margin: 1.5rem auto;
   text-align: center;
